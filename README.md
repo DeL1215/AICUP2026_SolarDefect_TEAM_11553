@@ -81,9 +81,10 @@ aicup_data/
    ```bat
    python -m training.crack.train --batch 4 --workers 4 --device 0
    python -m training.panel.train_ir --batch 4 --workers 8 --device 0
-   python -m training.panel.train_eo --profile large-panel --finetune --weights <EO Panel 父模型 best.pt> --batch 0.8 --workers 8
+   python -m training.panel.train_eo --batch 1 --workers 8
+   python -m training.panel.train_eo --profile large-panel --finetune --weights outputs/training/<上一行的 Run>/weights/best.pt --batch 0.8 --workers 8
    ```
-   EO Panel 父模型 `eo_panel_20261013_01` 已遺失，重訓時改以 COCO 預訓練的 `yolo26l-seg.pt` 當 `--weights`，結果會與部署權重不同。
+   EO Panel 分兩階段：第一行由 COCO 預訓練權重起訓（1280、mask_ratio 2，對應原父模型 `eo_panel_20261013_01` 的配方），第二行以它微調為部署版本。原父模型權重已遺失，第一階段的資料也多了近拍視圖，重訓結果會與部署權重不同。
 3. **訓練 Hotspot 分類器**（先留出選輪，再以同輪數全量重訓）
    ```bat
    python -m training.hotspot_peer.train

@@ -4047,3 +4047,12 @@ python -m training.hotspot_peer.train --replace-external-with-bright-halos --add
 - **原因文字**：1,935 則中 1,511 則與最終提交逐字相同，424 則不同（hotspot 422、crack 2）。逐字取自官方 Train 原因句的比例：重現 1,857／1,935，最終提交 1,856／1,935。Text 分數未經平台評分，只能推測相近。
 - **時間與資源**（RTX 4060 Ti 16 GB，`reproduce_20261215_logs/gpu_usage.csv` 每 2 秒取樣）：開始 15:42:31；偵測結束 16:53:06（4,234 秒，含模型載入，平均 3.04 秒／張）；原因生成結束 17:44:28（3,083 秒，1,935 次 VLM 呼叫，約 1.6 秒／則，含 DINOv2 載入）；寫檔與格式檢查完成 17:46:13，全程約 2 小時 4 分。整卡記憶體最高 14,612 MiB，啟動前常駐 1,632 MiB。
 - **產物**：`outputs/predictions/reproduce_20261215/`、`outputs/predictions/reproduce_20261215_logs/`（皆不入 Git）。
+
+## 2026-12-15 公開 repo 全新 clone 復現檢查
+
+- 從 GitHub 全新 clone `AICUP2026_SolarDefect_TEAM_11553`（commit `e8b01ff`）到另一個資料夾，依 README `scripts/download_assets.py` 下載 Release 資產（SHA-256 核對通過）、`copy .env.example .env`，官方資料以目錄連結放在 `aicup_data/`。
+- `python run_pipeline.py --stage detect --modality both`：1,392 張偵測與最終提交 `submission_20261203_bright_halo_deep_rim/submission.json` 的 label／points 逐張相同（0 差異；solar_panel 61,819、crack 50、hotspot 1,885）。
+- 依 README 重建資料集：`eo_panel_large_finetune`、`panel_robust_official_20261119` 與凍結版逐檔相同；`datasets_gt_jitter_20261013/eo_crack` 影像與標籤逐檔相同（只差 yaml 絕對路徑，凍結版另有未使用的 `ir_hotspot` 子集）。
+- 三個分割模型的訓練指令 `--dry-run` 皆通過；Hotspot `training.hotspot_peer.train --epochs 1` 在暫存 clone 完整跑完並產出權重與門檻（冒煙測試，未部署）。
+- 發現並修正：README 原 EO Panel 重訓指令以 `yolo26l-seg.pt` 搭配 `--finetune` 會被程式拒絕，改為兩階段（先 COCO 起訓、再 large-panel 微調）。
+- 暫存 clone 已刪除。
