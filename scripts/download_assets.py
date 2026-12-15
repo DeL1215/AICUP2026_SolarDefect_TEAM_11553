@@ -5,12 +5,14 @@ Run from the repository root:  python scripts/download_assets.py [--include-hold
 """
 import argparse
 import hashlib
+import os
 import shutil
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE = 'https://github.com/DeL1215/AICUP2026_SolarDefect_TEAM_11553/releases/download/v1.0-final/'
+# AICUP_ASSET_BASE overrides the source (e.g. a file:/// URL of a local mirror ending in /)
+RELEASE = os.environ.get('AICUP_ASSET_BASE', 'https://github.com/DeL1215/AICUP2026_SolarDefect_TEAM_11553/releases/download/v1.0-final/')
 
 # asset name -> (destination, sha256, needed for the final inference)
 ASSETS = {
