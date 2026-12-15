@@ -45,6 +45,71 @@ python run_pipeline.py --stage all --modality both --debug-every 0 --output-dir 
 
 分階段推論、續跑與訓練命令見[指令](docs/指令.txt)。
 
+## 資料目錄結構
+
+```text
+aicup_data/
+├─ 9_16_train_set/train/{EO,IR}/image/train_XXXX.jpg     官方 Train 影像（1,046 對）
+├─ 9_16_train_set/train/{EO,IR}/label/train_XXXX.json    LabelMe 多邊形標註（含 reason）
+├─ 9_30_test_set/test/{EO,IR}/image/test_XXX.jpg         官方 Test 影像（各 696 張）
+└─ SolarDefectDataset_supplement/train_groups.csv        官方分組（Hotspot 留出用）
+```
+
+## 所需硬體與執行時間
+
+驗證機：Windows 11、Intel Core i5-14400、RAM 96 GB、NVIDIA RTX 4060 Ti 16 GB。
+
+| 階段 | 時間 | 備註 |
+|---|---|---|
+| 推論：偵測（1,392 張） | 約 70.6 分鐘 | 平均約 3.0 秒／張；整卡 GPU 記憶體峰值 14.3 GB |
+| 推論：根因文字（1,935 則） | 約 51.4 分鐘 | 經 OpenRouter API，需網路與 `OPENROUTER_API_KEY`，費用約 USD 0.3 |
+| 訓練：EO Panel、IR Panel、EO Crack | 約 1.2、3.4、2.4 小時 | EO Panel 只計續訓段 |
+| 訓練：三個 Hotspot 分類器（留出＋全量） | 合計約 2.3 小時 | |
+
+## 從訓練到產生提交檔
+
+以下從專案根目錄執行（Windows CMD）。只重現最終提交時，跳過步驟 1–3，直接執行步驟 4。
+
+1. **建立 Panel／Crack 資料集**（官方標註 → YOLO 格式，依近重複分組切分）
+   ```bat
+   python -m training.panel.build_base
+   python -m training.panel.build_eo
+   python -m training.panel.build_ir
+   python -m training.crack.build
+   ```
+2. **訓練分割模型**（輸出到 `outputs/training/<run>/weights/best.pt`）
+   ```bat
+   python -m training.crack.train --batch 4 --workers 4 --device 0
+   python -m training.panel.train_ir --batch 4 --workers 8 --device 0
+   python -m training.panel.train_eo --profile large-panel --finetune --weights <EO Panel 父模型 best.pt> --batch 0.8 --workers 8
+   ```
+   EO Panel 父模型 `eo_panel_20261013_01` 已遺失，重訓時改以 COCO 預訓練的 `yolo26l-seg.pt` 當 `--weights`，結果會與部署權重不同。
+3. **訓練 Hotspot 分類器**（先留出選輪，再以同輪數全量重訓）
+   ```bat
+   python -m training.hotspot_peer.train
+   python -m training.hotspot_peer.train --final-from outputs/training/<留出 Run>
+   python -m training.hotspot_peer.ensemble --holdout <留出 Run…> --final <全量 Run…>
+   ```
+   上面是彩色專家的現行配方；兩個灰階成員需用 [`training/hotspot_peer/legacy/`](training/hotspot_peer/legacy/README.md) 的當時原始碼。推論前會核對權重 SHA-256，改用重訓權重時需同步更新部署設定（`ensemble.json`、門檻檔）。
+4. **推論並產生提交檔**
+   ```bat
+   python run_pipeline.py --stage all --modality both --debug-every 0 --output-dir outputs/predictions/reproduce
+   ```
+   只做偵測、不呼叫付費 API：`--stage detect`；偵測完成後再補原因：`--stage reason --output-dir <同一目錄>`。
+
+## 預期輸出
+
+`outputs/predictions/reproduce/` 內：
+
+| 檔案 | 內容 |
+|---|---|
+| `submission.json` | 上傳檔（官方格式，已通過官方檢查函式） |
+| `detections.progress.jsonl` | 每張影像的偵測結果 |
+| `reasons.progress.jsonl`、`vlm_requests.jsonl` | 每個異常的根因文字與 API 請求紀錄 |
+| `coverage.json`、`run_manifest.json` | 輸入覆蓋檢查、權重與設定的 SHA-256 綁定 |
+
+全量重現（2026-12-15）的偵測結果與最終提交逐項相同：solar_panel 61,819、crack 50、hotspot 1,885；根因文字 1,935 則中 1,511 則逐字相同。
+
 ## 文件
 
 | 文件 | 內容 |
