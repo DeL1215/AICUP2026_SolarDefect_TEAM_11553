@@ -1,0 +1,14 @@
+{
+  "model": "eo_panel",
+  "status": "complete",
+  "phase": "ready_for_review",
+  "pid": 16616,
+  "epoch": 63,
+  "epochs": 150,
+  "batch": 1046,
+  "actual_batch": 1,
+  "effective_batch": 64,
+  "best_epoch": 33,
+  "updated_at": "2026-11-17T11:48:01.430296+08:00",
+  "cuda_peak_allocated_gib": 12.026806831359863
+}

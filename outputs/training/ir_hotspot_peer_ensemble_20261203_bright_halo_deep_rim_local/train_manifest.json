@@ -1,0 +1,40 @@
+{
+  "policy": {
+    "scheme": "ir_hotspot_peer_relative_v2",
+    "size": 128,
+    "margin": 0.15,
+    "clip": [
+      -3.0,
+      10.0
+    ],
+    "c_floor": 3.0,
+    "gray": "native gray unchanged; ironbow color -> palette index (64^3 nearest table)",
+    "value": "(x - panel p50) / median_frame(p99 - p50); outside polygon 0",
+    "channels": "[value/4, value/4, polygon mask]",
+    "stats_pixels": "polygon eroded 3x3"
+  },
+  "scheme": "peer ensemble",
+  "tta": true,
+  "holdout_members": [
+    "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_20261129_004425_local",
+    "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_synth_20261129_183537_local"
+  ],
+  "final_members": [
+    {
+      "run": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_final_20261129_010305_local",
+      "weights": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_final_20261129_010305_local\\weights\\best.pt",
+      "weights_sha256": "573fb7bfe850f856c168e2ddc2bdbc1d1072630857c37c5977288398eafe2e43"
+    },
+    {
+      "run": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_synth_final_20261129_201337_local",
+      "weights": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_synth_final_20261129_201337_local\\weights\\best.pt",
+      "weights_sha256": "f5cf10c927a127e24c439dcdeab866ab85f6e26a106409021eea01762394313f"
+    }
+  ],
+  "threshold_method": "holdout members, max mean F1 over the four validation sets",
+  "sources_sha256": {
+    "training\\hotspot_peer\\ensemble.py": "4d864f09681ab3f40513666385de39c5ea5433b1f705f61605a6fd622e8191b6",
+    "training\\hotspot_peer\\train.py": "088182178e0efe41b1a3e8bb66b60d19e7350725fdf02184af5140e4482cd4db",
+    "inference\\detectors\\peer_input.py": "b37c7516af0230d396b0e5cd76403473233ab9c3824641d4bf38562fd73cb038"
+  }
+}

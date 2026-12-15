@@ -1,0 +1,13 @@
+{
+  "confidence": 0.8058058058058059,
+  "precision": 0.9869488527363413,
+  "recall": 0.990770901194354,
+  "f1": 0.9888561838095336,
+  "weights_sha256": "731f5a7e49079cab0671dc13b8bf0577c731ed1295d0934820d670648a160e56",
+  "method": "official best-checkpoint Val mask IoU.5 interpolated F1-confidence curve maximum",
+  "curve_points": 1000,
+  "interpolated_curve": true,
+  "official_tiou": false,
+  "validation_scope": "fixed original full-image Val; adaptive tiling/postprocessing not recalibrated",
+  "dataset_report_sha256": "7cd0862aa192c15ace26905f53fc4962e42fa051a6d5834838fa5c75e534edba"
+}

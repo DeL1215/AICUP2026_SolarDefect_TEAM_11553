@@ -1,0 +1,23 @@
+﻿{
+    "pid":  39272,
+    "arguments":  [
+                      "-u",
+                      "-m",
+                      "training.train_ir_panel",
+                      "--epochs",
+                      "150",
+                      "--patience",
+                      "30",
+                      "--batch",
+                      "4",
+                      "--workers",
+                      "8",
+                      "--device",
+                      "0"
+                  ],
+    "started_at":  "2026-11-21T11:03:54.5178611+08:00",
+    "startup_log":  "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_panel_20261121_110507_local\\launch.log",
+    "startup_stderr":  "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_panel_20261121_110507_local\\launch.stderr.log",
+    "output_dir":  "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_panel_20261121_110507_local",
+    "status":  "complete"
+}

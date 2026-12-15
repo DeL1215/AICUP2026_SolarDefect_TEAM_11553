@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "phase": "ready_for_review",
+  "run_dir": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_panel_20261121_110507_local",
+  "model": "ir_panel",
+  "pid": 39272,
+  "epoch": 141,
+  "epochs": 150,
+  "started_at": "2026-11-21T11:05:07.768148+08:00",
+  "updated_at": "2026-11-21T14:29:19.818005+08:00",
+  "optimizer": "AdamW",
+  "actual_batch": 4,
+  "effective_batch": 64,
+  "batch": 256,
+  "batches": 256,
+  "loss": {
+    "box_loss": 0.2000722587108612,
+    "seg_loss": 0.27389878034591675,
+    "cls_loss": 0.07418017089366913,
+    "l1_loss": 0.001124078524298966,
+    "sem_loss": 0.06636475771665573
+  },
+  "cuda_peak_allocated_gib": 4.507699966430664,
+  "validation_precision": "float32",
+  "metrics": {
+    "metrics/precision(B)": 0.9857582203525319,
+    "metrics/recall(B)": 0.998099891422367,
+    "metrics/mAP50(B)": 0.9947122625927312,
+    "metrics/mAP50-95(B)": 0.9268624149845458,
+    "metrics/precision(M)": 0.9823346649628638,
+    "metrics/recall(M)": 0.993756786102063,
+    "metrics/mAP50(M)": 0.9943483675483127,
+    "metrics/mAP50-95(M)": 0.8142448556609445
+  },
+  "best_fitness": 1.74115
+}

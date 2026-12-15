@@ -1,0 +1,71 @@
+{
+  "weight": 1.0,
+  "threshold": 0.9445338249206543,
+  "peer_center": 2.81,
+  "best_epoch": 5,
+  "source": "holdout run outputs\\training\\ir_hotspot_peer_bright_halo_holdout_20261203_deep_rim_local",
+  "holdout_metrics": {
+    "real_color": {
+      "at_threshold": {
+        "tp": 29,
+        "fp": 2,
+        "fn": 9,
+        "f1": 0.8405797101449275,
+        "pred_rate": 0.00901949374454466
+      },
+      "classifier_ap_bestf1": [
+        0.8304863453851822,
+        0.8405797101449275
+      ],
+      "peer_feature_ap_bestf1": [
+        0.827755336235018,
+        0.7951807228915663
+      ],
+      "per_group": {
+        "G01": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "f1": 0.0,
+          "pred_rate": 0.0
+        },
+        "G03": {
+          "tp": 29,
+          "fp": 2,
+          "fn": 2,
+          "f1": 0.9354838709677419,
+          "pred_rate": 0.06365503080082136
+        },
+        "G05": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.0
+        },
+        "G10": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.0
+        }
+      }
+    }
+  },
+  "policy": {
+    "scheme": "ir_hotspot_peer_relative_v2",
+    "size": 128,
+    "margin": 0.15,
+    "clip": [
+      -3.0,
+      10.0
+    ],
+    "c_floor": 3.0,
+    "gray": "native gray unchanged; ironbow color -> palette index (64^3 nearest table)",
+    "value": "(x - panel p50) / median_frame(p99 - p50); outside polygon 0",
+    "channels": "[value/4, value/4, polygon mask]",
+    "stats_pixels": "polygon eroded 3x3"
+  },
+  "weights_sha256": "d9f757261474d709cda81edaaf495cf653dbbe28e0dedf0b0bf7e91bc11cbe3b"
+}

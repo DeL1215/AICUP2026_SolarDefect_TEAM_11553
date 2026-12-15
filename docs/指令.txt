@@ -1,0 +1,42 @@
+AI CUP 操作指令（Windows CMD，從專案根目錄執行）
+
+cd /d D:\2026CodeProjects\AICUP_solarpanel
+conda activate aicup-solarpanel
+
+純偵測（全量 EO＋IR；輸出至新時間戳目錄）
+python run_pipeline.py --stage detect --modality both --debug-every 50
+
+純偵測＋異常 Debug
+python run_pipeline.py --stage detect --modality both --save-hotspot-debug --save-crack-debug --debug-gray-compare --debug-every 50
+
+純偵測並直接輸出空文字提交檔（不跑 VLM；reason 為空字串）
+python run_pipeline.py --stage detect --modality both --empty-reasons --debug-every 50
+
+短測（每種模態 2 張）
+python run_pipeline.py --stage detect --modality both --limit-per-modality 2 --debug-every 1
+
+全量含原因生成（產生付費 API 請求）
+python run_pipeline.py --stage all --modality both --save-hotspot-debug --debug-gray-compare --debug-every 50
+
+只接續原因生成（付費；將路徑換成同一個已完成的偵測 Run）
+python run_pipeline.py --stage reason --modality both --output-dir outputs/predictions/請替換為既有偵測目錄
+原偵測若加 --hotspot-run，接續時保留同樣參數。
+更換權重、程式或其他綁定設定時使用新的輸出目錄。
+
+訓練入口（training/；各正式模型的配方，訓練不自動部署；加 --dry-run 只印配置）
+EO Crack：python -m training.crack.train --batch 4 --workers 4 --device 0
+EO Panel：python -m training.panel.train_eo --profile large-panel --finetune --weights <父模型 eo_panel_20261013_01 best.pt> --batch 0.8 --workers 8
+  （父模型 eo_panel_20261013_01 的權重已於 2026-12-15 清理時刪除，只留 SHA-256 於部署 Run 的 train_manifest.json；顯存不足時續訓：--resume <run>/weights/last.pt --batch 1）
+IR Panel：python -m training.panel.train_ir --batch 4 --workers 8 --device 0
+Hotspot peer（0.60745 彩色專家）：python -m training.hotspot_peer.train（留出）；加 --final-from <留出 Run>（全量）。預設 30 輪、耐心 6；同一配方的長排程可用 --epochs 與 --patience。
+  合成熱點預設開啟，ensemble：python -m training.hotspot_peer.ensemble --holdout <留出 Run…> --final <全量 Run…>
+
+資料集（training/datasets/，保留正式模型訓練直接用到的 3 個）
+datasets_gt_jitter_20261013（EO Crack）：python -m training.crack.build（重建與凍結資料逐檔相同）
+panel_datasets（中間資料，已刪除，可重建）：python -m training.panel.build_base（官方標註 → YOLO Panel，近重複分組切分）
+eo_panel_large_finetune：python -m training.panel.build_eo（由 panel_datasets 建）
+panel_robust_official_20261119：python -m training.panel.build_ir（由 panel_datasets 建）
+Hotspot peer 直接讀官方 Train（aicup_data/9_16_train_set）與 train_groups.csv，不需另建資料集。
+
+現役設定見 docs/推論流程.md
+四模型訓練與重現證據見 docs/訓練與資料方案.md

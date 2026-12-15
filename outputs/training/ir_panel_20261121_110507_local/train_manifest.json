@@ -1,0 +1,121 @@
+{
+  "scheme": "eo_ir_panel_official_scale_v1",
+  "model": "ir_panel",
+  "trainer": "official SegmentationTrainer/Validator/loss",
+  "initializer": "official COCO YOLO26l-seg; fresh restart",
+  "initial_weights_sha256": "636024306410afa1732692322fba57d22ea2b1c2f07613fcee131a93d7dd380c",
+  "arguments": {
+    "hsv_h": 0.0,
+    "hsv_s": 0.0,
+    "hsv_v": 0.0,
+    "degrees": 45.0,
+    "translate": 0.04,
+    "scale": 0.12,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "flipud": 0.5,
+    "fliplr": 0.5,
+    "bgr": 0.0,
+    "mosaic": 0.0,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "erasing": 0.0,
+    "data": "D:\\2026CodeProjects\\AICUP_solarpanel\\training\\datasets\\panel_robust_official_20261119\\ir_panel\\dataset.yaml",
+    "epochs": 150,
+    "patience": 30,
+    "batch": 4,
+    "workers": 8,
+    "device": "0",
+    "imgsz": 640,
+    "mask_ratio": 4,
+    "project": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training",
+    "name": "ir_panel_20261121_110507_local",
+    "exist_ok": true,
+    "optimizer": "auto",
+    "nbs": 64,
+    "seed": 42,
+    "deterministic": true,
+    "single_cls": true,
+    "cos_lr": true,
+    "amp": true,
+    "cache": false,
+    "plots": true,
+    "val": true,
+    "rect": false,
+    "overlap_mask": true,
+    "close_mosaic": 0
+  },
+  "photometric": {
+    "unchanged_probability": 0.4,
+    "brightness_probability": 0.3,
+    "brightness": {
+      "backend": "official RandomHSV",
+      "hsv_v": 0.3,
+      "gain": [
+        0.7,
+        1.3
+      ]
+    },
+    "contrast_probability": 0.3,
+    "contrast_factor": [
+      0.8,
+      1.3
+    ],
+    "exclusive": true,
+    "train_only": true
+  },
+  "gamma": false,
+  "validation_precision": "FP32 via on_val_start; training AMP unchanged",
+  "dataset": "D:\\2026CodeProjects\\AICUP_solarpanel\\training\\datasets\\panel_robust_official_20261119",
+  "dataset_report_sha256": "7cd0862aa192c15ace26905f53fc4962e42fa051a6d5834838fa5c75e534edba",
+  "dataset_distribution": {
+    "imgsz": 640,
+    "original_train": 837,
+    "original_val": 209,
+    "original_instances": {
+      "train": 23016,
+      "val": 3685
+    },
+    "extra_large": 104,
+    "extra_small": 80,
+    "train_images": 1021,
+    "val_images": 209,
+    "extra_candidates": {
+      "large": 554,
+      "small": 246
+    },
+    "exact_duplicate_labels_removed": 0
+  },
+  "formal_env_sha256": "57a3190f150191c511a4898669c57b5ccc018ab612224e040352ea567c2d1ff0",
+  "formal_models_sha256": {
+    "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\eo_panel_20261116_035130_local\\weights\\best.pt": "c6dcc6b06f225abc3fdc54db8b759bdc6276ceb07ab0bcebd13eac67687e70d4",
+    "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\from_cloud\\ir_panel_20261013_01\\weights\\best.pt": "1a80aa01f73f92a42dcb85fbf540c9f5384b6df1b89fd32bbb7bd1f560695e2f",
+    "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\eo_crack_20261013_01\\weights\\best.pt": "74d03b2b1fd7314dd83cf995a6f5b1bb546e221f2eb99c74b4ac962b81dd4455",
+    "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_seg_20261120_133340_local\\weights\\best.pt": "434da427b7b191d38471c1c8af763d013ffaa1e7328ba827b5bf1fe246782944"
+  },
+  "source_sha256": {
+    "training/train_panel.py": "0e43f4b308de8e0f08d8a5ac641b48446bfe311b782620c8d4b12e188f272a18",
+    "training/build/prepare_panel_robust.py": "c82dd2513f00ce1dd98811544d7af48b6e480a9aeec6b82331a278b3c26941ba",
+    "training/build/prepare_eo_panel_finetune.py": "99fef289f09ff70affc9a2ce3527927ed20cafa3d4ed63a41ef9081d2a952393",
+    "training/model_config.py": "37afa76501324a532c3c9a4b37addb972f09eb59ae1daa1bdb95978cd65463e1",
+    "training/train_common.py": "c151a2a9895f97f8c2f4765a62b41b8b092cf9d1c03498c5212128ca2ee62536",
+    "training/hotspot_common.py": "f274ec1e98f4f43707518f0ccee408f84d73211452d70fc067af2fda67c9c4a7",
+    "inference/config.py": "6b081e91181cf76c6dcce36a8e5d40b5b8abef69049e80c7b81ae5c5558ee725",
+    "inference/detectors/panel_tiling.py": "d3bb74f9107138874743dcac41f92c83810bbe49335e9a3ee504b5ced73c89db",
+    "inference/detectors/yolo.py": "fc19447ab084787af898f8f83d0931c0c0057e46cacb96a6ae255a1774912973",
+    "inference/pipeline.py": "a354b30627417a72bcf0032b9c91e25a62665b48cd4a663dea581bac39d6b8de"
+  },
+  "checkpoint_selection": "official Box+Mask AP fitness; EMA best",
+  "cuda_allocator_fraction": 0.9,
+  "automatic_deployment": false,
+  "versions": {
+    "ultralytics": "8.4.164",
+    "torch": "2.14.1+cu132"
+  },
+  "actual_optimizer": "AdamW",
+  "actual_batch": 4,
+  "effective_batch": 64,
+  "actual_completed_epochs": 141,
+  "best_weights_sha256": "731f5a7e49079cab0671dc13b8bf0577c731ed1295d0934820d670648a160e56"
+}

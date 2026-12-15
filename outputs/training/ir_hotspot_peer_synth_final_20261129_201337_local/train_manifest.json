@@ -1,0 +1,104 @@
+{
+  "args": {
+    "run_dir": "None",
+    "final_from": "outputs\\training\\ir_hotspot_peer_synth_20261129_183537_local",
+    "epochs": "30",
+    "samples": "6400",
+    "batch": "64",
+    "lr": "0.0005",
+    "workers": "6",
+    "device": "0",
+    "seed": "42",
+    "synth": "parametric",
+    "short_edge_weight": "1.0"
+  },
+  "policy": {
+    "scheme": "ir_hotspot_peer_relative_v2",
+    "size": 128,
+    "margin": 0.15,
+    "clip": [
+      -3.0,
+      10.0
+    ],
+    "c_floor": 3.0,
+    "gray": "native gray unchanged; ironbow color -> palette index (64^3 nearest table)",
+    "value": "(x - panel p50) / median_frame(p99 - p50); outside polygon 0",
+    "channels": "[value/4, value/4, polygon mask]",
+    "stats_pixels": "polygon eroded 3x3"
+  },
+  "val_groups": [
+    "G01",
+    "G03",
+    "G05",
+    "G10"
+  ],
+  "color_augmentation": {
+    "render": "per-frame auto-range onto ironbow",
+    "q_lo": [
+      0.5,
+      2.0
+    ],
+    "q_hi": [
+      99.0,
+      99.95
+    ],
+    "gamma": [
+      1.0,
+      1.8
+    ],
+    "jpeg": [
+      0,
+      75,
+      85,
+      95
+    ],
+    "val": {
+      "q_lo": 1.0,
+      "q_hi": 99.9,
+      "gamma": 1.5,
+      "jpeg": 85
+    }
+  },
+  "synthesis": {
+    "p_normal_to_positive": 0.2,
+    "real_positive_share": 0.15,
+    "cells": [
+      6,
+      10
+    ],
+    "types": {
+      "spot": 0.35,
+      "cell": 0.25,
+      "multi": 0.15,
+      "strip": 0.15,
+      "edge": 0.1
+    },
+    "amplitude_x_C": [
+      3.0,
+      9.0
+    ],
+    "edge_softness_cells": 0.15,
+    "texture": "x(0.85 + 0.3 * smoothed noise)",
+    "short_edge_hard_negative_weight": 1.0,
+    "val_rate": 0.05,
+    "val_groups": [
+      "G05",
+      "G10"
+    ],
+    "mode": "parametric"
+  },
+  "epochs": 16,
+  "peer_center": 2.81,
+  "holdout_run": "outputs\\training\\ir_hotspot_peer_synth_20261129_183537_local",
+  "train_panels": 26701,
+  "train_pos": 444,
+  "train_short_edge_hard": 126,
+  "val": {},
+  "sources_sha256": {
+    "training\\hotspot_peer\\train.py": "088182178e0efe41b1a3e8bb66b60d19e7350725fdf02184af5140e4482cd4db",
+    "inference\\detectors\\peer_input.py": "b37c7516af0230d396b0e5cd76403473233ab9c3824641d4bf38562fd73cb038",
+    "weights\\base_models\\yolo26l-cls.pt": "7a3aebb7de6f5d79f0153da627a5f68bd3d7df30e648c0fdb7f9217986ee129e",
+    "aicup_data\\SolarDefectDataset_supplement\\train_groups.csv": "a0a32c7e892a72e42d986e803d8b57afc963c5ceaa959092cb375215ca48c2f8",
+    "outputs\\training\\ir_hotspot_cls_short_edge_20261126_171839_local\\short_edge_review.json": "029bcb76b096090c37d64b5fb21d5d85c43737c1e3cef27e75fdd4609533b4d6"
+  }
+}

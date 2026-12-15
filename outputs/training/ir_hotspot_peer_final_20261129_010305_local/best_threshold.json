@@ -1,0 +1,126 @@
+{
+  "weight": 1.0,
+  "threshold": 0.25594761967658997,
+  "peer_center": 2.81,
+  "best_epoch": 11,
+  "source": "holdout run D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_20261129_004425_local",
+  "holdout_metrics": {
+    "real": {
+      "fused_at_threshold": {
+        "tp": 36,
+        "fp": 18,
+        "fn": 2,
+        "f1": 0.782608695652174,
+        "pred_rate": 0.01571137620017457
+      },
+      "classifier_ap_bestf1": [
+        0.8189007165367144,
+        0.8571428571428571
+      ],
+      "peer_ap_bestf1": [
+        0.7338257585434239,
+        0.7671232876712328
+      ],
+      "fused_ap_bestf1": [
+        0.8189007165367144,
+        0.8571428571428571
+      ],
+      "per_group": {
+        "G01": {
+          "tp": 7,
+          "fp": 4,
+          "fn": 0,
+          "f1": 0.7777777777777778,
+          "pred_rate": 0.005303760848601736
+        },
+        "G03": {
+          "tp": 29,
+          "fp": 10,
+          "fn": 2,
+          "f1": 0.8285714285714286,
+          "pred_rate": 0.08008213552361396
+        },
+        "G05": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.007978723404255319
+        },
+        "G10": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.002
+        }
+      }
+    },
+    "fake": {
+      "fused_at_threshold": {
+        "tp": 31,
+        "fp": 10,
+        "fn": 7,
+        "f1": 0.7848101265822784,
+        "pred_rate": 0.0119290078556881
+      },
+      "classifier_ap_bestf1": [
+        0.7162281222315475,
+        0.7848101265822784
+      ],
+      "peer_ap_bestf1": [
+        0.012856148771869792,
+        0.03234880450070324
+      ],
+      "fused_ap_bestf1": [
+        0.7162281222315475,
+        0.7848101265822784
+      ],
+      "per_group": {
+        "G01": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 0,
+          "f1": 0.8235294117647058,
+          "pred_rate": 0.0048216007714561235
+        },
+        "G03": {
+          "tp": 24,
+          "fp": 1,
+          "fn": 7,
+          "f1": 0.8571428571428571,
+          "pred_rate": 0.0513347022587269
+        },
+        "G05": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.007978723404255319
+        },
+        "G10": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.006
+        }
+      }
+    }
+  },
+  "policy": {
+    "scheme": "ir_hotspot_peer_relative_v2",
+    "size": 128,
+    "margin": 0.15,
+    "clip": [
+      -3.0,
+      10.0
+    ],
+    "c_floor": 3.0,
+    "gray": "native gray unchanged; ironbow color -> palette index (64^3 nearest table)",
+    "value": "(x - panel p50) / median_frame(p99 - p50); outside polygon 0",
+    "channels": "[value/4, value/4, polygon mask]",
+    "stats_pixels": "polygon eroded 3x3"
+  },
+  "weights_sha256": "573fb7bfe850f856c168e2ddc2bdbc1d1072630857c37c5977288398eafe2e43"
+}

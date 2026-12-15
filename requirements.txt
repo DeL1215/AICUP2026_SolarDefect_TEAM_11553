@@ -1,0 +1,16 @@
+# Verified environment of the final submission (2026-12-03 / reproduced 2026-12-15):
+# Windows 11, Python 3.11.17, NVIDIA RTX 4060 Ti 16 GB, CUDA 13.2 wheels.
+--extra-index-url https://download.pytorch.org/whl/cu132
+
+torch==2.14.1+cu132
+torchvision==0.29.1+cu132
+ultralytics==8.4.164
+numpy==2.4.6
+opencv-python==5.0.0.93
+Pillow==12.3.0
+PyYAML==6.0.3
+openai==3.24.0
+pydantic==2.13.5
+python-dotenv==1.2.4
+requests==2.34.2
+pytest==9.1.1

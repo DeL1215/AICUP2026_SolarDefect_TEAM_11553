@@ -1,0 +1,3549 @@
+{
+  "version": 1,
+  "corrections": {
+    "train_0002": {
+      "0": "hotspot",
+      "1": "hotspot",
+      "2": "solar_panel"
+    },
+    "train_0004": {
+      "7": "hotspot"
+    },
+    "train_0005": {
+      "22": "hotspot"
+    },
+    "train_0007": {
+      "1": "hotspot",
+      "0": "solar_panel"
+    },
+    "train_0011": {
+      "21": "hotspot"
+    },
+    "train_0012": {
+      "5": "hotspot",
+      "4": "solar_panel",
+      "2": "hotspot"
+    },
+    "train_0013": {
+      "5": "hotspot",
+      "4": "solar_panel"
+    },
+    "train_0017": {
+      "3": "hotspot",
+      "48": "solar_panel"
+    },
+    "train_0021": {
+      "4": "hotspot"
+    },
+    "train_0022": {
+      "4": "hotspot"
+    },
+    "train_0023": {
+      "47": "solar_panel",
+      "18": "hotspot",
+      "38": "hotspot",
+      "3": "hotspot",
+      "0": "solar_panel",
+      "43": "solar_panel",
+      "40": "hotspot",
+      "10": "solar_panel",
+      "59": "hotspot",
+      "4": "hotspot",
+      "1": "hotspot",
+      "5": "hotspot",
+      "15": "hotspot",
+      "65": "solar_panel",
+      "36": "hotspot",
+      "60": "hotspot"
+    },
+    "train_0025": {
+      "27": "hotspot"
+    },
+    "train_0026": {
+      "1": "solar_panel"
+    },
+    "train_0027": {
+      "0": "solar_panel"
+    },
+    "train_0030": {
+      "0": "hotspot"
+    },
+    "train_0032": {
+      "3": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0035": {
+      "1": "hotspot",
+      "12": "hotspot",
+      "2": "solar_panel",
+      "14": "hotspot",
+      "5": "solar_panel",
+      "4": "solar_panel",
+      "16": "solar_panel",
+      "9": "solar_panel",
+      "8": "hotspot"
+    },
+    "train_0037": {
+      "36": "hotspot"
+    },
+    "train_0039": {
+      "14": "hotspot",
+      "9": "solar_panel",
+      "5": "hotspot",
+      "8": "solar_panel",
+      "10": "solar_panel"
+    },
+    "train_0041": {
+      "3": "solar_panel",
+      "2": "solar_panel"
+    },
+    "train_0042": {
+      "8": "hotspot",
+      "3": "hotspot",
+      "4": "hotspot",
+      "11": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0043": {
+      "0": "solar_panel",
+      "6": "hotspot",
+      "4": "solar_panel"
+    },
+    "train_0046": {
+      "2": "hotspot"
+    },
+    "train_0048": {
+      "11": "hotspot",
+      "24": "hotspot",
+      "54": "hotspot",
+      "15": "hotspot",
+      "6": "hotspot",
+      "30": "hotspot",
+      "34": "hotspot",
+      "52": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0052": {
+      "5": "hotspot"
+    },
+    "train_0053": {
+      "2": "solar_panel"
+    },
+    "train_0054": {
+      "6": "hotspot",
+      "9": "hotspot"
+    },
+    "train_0055": {
+      "3": "hotspot"
+    },
+    "train_0059": {
+      "5": "hotspot",
+      "4": "solar_panel"
+    },
+    "train_0061": {
+      "0": "hotspot"
+    },
+    "train_0062": {
+      "41": "hotspot",
+      "30": "hotspot",
+      "49": "solar_panel",
+      "40": "hotspot",
+      "8": "hotspot",
+      "13": "solar_panel",
+      "14": "hotspot",
+      "47": "hotspot",
+      "43": "hotspot",
+      "20": "solar_panel",
+      "26": "hotspot",
+      "32": "hotspot",
+      "16": "hotspot",
+      "50": "solar_panel"
+    },
+    "train_0063": {
+      "74": "hotspot"
+    },
+    "train_0015": {
+      "7": "hotspot"
+    },
+    "train_0016": {
+      "2": "hotspot"
+    },
+    "train_0036": {
+      "50": "hotspot"
+    },
+    "train_0045": {
+      "3": "hotspot"
+    },
+    "train_0050": {
+      "71": "hotspot"
+    },
+    "train_0066": {
+      "67": "hotspot"
+    },
+    "train_0068": {
+      "8": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0069": {
+      "46": "hotspot",
+      "55": "hotspot",
+      "36": "solar_panel",
+      "38": "solar_panel",
+      "53": "solar_panel",
+      "41": "solar_panel",
+      "57": "solar_panel",
+      "49": "solar_panel"
+    },
+    "train_0070": {
+      "84": "hotspot"
+    },
+    "train_0072": {
+      "83": "hotspot"
+    },
+    "train_0075": {
+      "54": "hotspot"
+    },
+    "train_0076": {
+      "4": "hotspot",
+      "2": "hotspot",
+      "0": "solar_panel"
+    },
+    "train_0077": {
+      "0": "hotspot"
+    },
+    "train_0078": {
+      "3": "hotspot",
+      "42": "hotspot",
+      "61": "solar_panel",
+      "20": "hotspot",
+      "38": "hotspot",
+      "47": "solar_panel",
+      "46": "hotspot",
+      "52": "solar_panel",
+      "59": "hotspot",
+      "22": "hotspot",
+      "51": "hotspot",
+      "14": "hotspot",
+      "35": "hotspot",
+      "57": "hotspot"
+    },
+    "train_0079": {
+      "1": "hotspot"
+    },
+    "train_0080": {
+      "2": "hotspot",
+      "7": "hotspot",
+      "6": "solar_panel"
+    },
+    "train_0081": {
+      "2": "hotspot"
+    },
+    "train_0083": {
+      "17": "hotspot",
+      "45": "hotspot",
+      "27": "solar_panel",
+      "55": "solar_panel",
+      "39": "solar_panel",
+      "50": "solar_panel",
+      "49": "solar_panel",
+      "11": "solar_panel"
+    },
+    "train_0084": {
+      "38": "hotspot"
+    },
+    "train_0086": {
+      "2": "hotspot"
+    },
+    "train_0087": {
+      "1": "hotspot",
+      "0": "hotspot",
+      "6": "solar_panel",
+      "2": "hotspot",
+      "9": "solar_panel"
+    },
+    "train_0088": {
+      "3": "hotspot"
+    },
+    "train_0090": {
+      "9": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0091": {
+      "2": "hotspot",
+      "25": "hotspot",
+      "61": "hotspot"
+    },
+    "train_0093": {
+      "1": "hotspot"
+    },
+    "train_0095": {
+      "22": "hotspot"
+    },
+    "train_0096": {
+      "4": "hotspot"
+    },
+    "train_0097": {
+      "72": "hotspot"
+    },
+    "train_0098": {
+      "8": "hotspot",
+      "0": "solar_panel",
+      "10": "solar_panel",
+      "11": "solar_panel"
+    },
+    "train_0101": {
+      "9": "hotspot",
+      "3": "solar_panel",
+      "6": "solar_panel",
+      "8": "solar_panel"
+    },
+    "train_0105": {
+      "6": "hotspot"
+    },
+    "train_0109": {
+      "1": "hotspot"
+    },
+    "train_0112": {
+      "7": "hotspot"
+    },
+    "train_0113": {
+      "53": "hotspot",
+      "33": "hotspot",
+      "17": "hotspot",
+      "13": "hotspot",
+      "0": "hotspot",
+      "14": "hotspot",
+      "1": "hotspot",
+      "50": "hotspot",
+      "34": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0114": {
+      "2": "hotspot",
+      "3": "solar_panel"
+    },
+    "train_0116": {
+      "0": "hotspot",
+      "40": "hotspot"
+    },
+    "train_0117": {
+      "13": "hotspot"
+    },
+    "train_0122": {
+      "1": "solar_panel"
+    },
+    "train_0124": {
+      "82": "hotspot"
+    },
+    "train_0125": {
+      "0": "hotspot",
+      "2": "solar_panel",
+      "4": "hotspot",
+      "11": "hotspot",
+      "1": "hotspot"
+    },
+    "train_0126": {
+      "8": "hotspot"
+    },
+    "train_0127": {
+      "5": "hotspot"
+    },
+    "train_0129": {
+      "38": "hotspot"
+    },
+    "train_0130": {
+      "43": "hotspot"
+    },
+    "train_0131": {
+      "6": "hotspot"
+    },
+    "train_0132": {
+      "2": "hotspot"
+    },
+    "train_0134": {
+      "51": "hotspot",
+      "56": "hotspot",
+      "6": "hotspot",
+      "54": "hotspot",
+      "28": "hotspot",
+      "39": "hotspot",
+      "55": "hotspot",
+      "62": "hotspot",
+      "8": "hotspot",
+      "45": "hotspot",
+      "20": "hotspot",
+      "58": "hotspot",
+      "40": "solar_panel"
+    },
+    "train_0136": {
+      "2": "hotspot"
+    },
+    "train_0139": {
+      "46": "hotspot"
+    },
+    "train_0141": {
+      "42": "hotspot",
+      "51": "hotspot",
+      "26": "hotspot",
+      "16": "hotspot",
+      "43": "hotspot",
+      "14": "hotspot",
+      "0": "hotspot",
+      "4": "hotspot",
+      "40": "hotspot",
+      "48": "hotspot",
+      "10": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0142": {
+      "31": "solar_panel",
+      "39": "solar_panel"
+    },
+    "train_0144": {
+      "0": "hotspot"
+    },
+    "train_0145": {
+      "3": "hotspot",
+      "4": "solar_panel",
+      "9": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0147": {
+      "82": "hotspot",
+      "27": "hotspot",
+      "17": "solar_panel",
+      "63": "solar_panel",
+      "28": "hotspot",
+      "4": "hotspot",
+      "8": "solar_panel",
+      "10": "solar_panel",
+      "83": "hotspot",
+      "74": "solar_panel"
+    },
+    "train_0148": {
+      "0": "hotspot"
+    },
+    "train_0151": {
+      "57": "hotspot"
+    },
+    "train_0153": {
+      "1": "solar_panel"
+    },
+    "train_0154": {
+      "7": "hotspot"
+    },
+    "train_0155": {
+      "1": "hotspot"
+    },
+    "train_0156": {
+      "51": "hotspot"
+    },
+    "train_0157": {
+      "9": "hotspot",
+      "2": "hotspot",
+      "14": "hotspot",
+      "0": "solar_panel",
+      "1": "hotspot",
+      "12": "solar_panel",
+      "3": "solar_panel"
+    },
+    "train_0158": {
+      "14": "hotspot",
+      "5": "hotspot",
+      "3": "hotspot",
+      "0": "hotspot",
+      "2": "solar_panel",
+      "4": "solar_panel"
+    },
+    "train_0161": {
+      "35": "hotspot"
+    },
+    "train_0162": {
+      "4": "hotspot"
+    },
+    "train_0165": {
+      "1": "hotspot"
+    },
+    "train_0166": {
+      "3": "hotspot"
+    },
+    "train_0167": {
+      "1": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0169": {
+      "60": "hotspot",
+      "49": "hotspot",
+      "40": "hotspot",
+      "59": "hotspot",
+      "24": "hotspot",
+      "43": "hotspot",
+      "16": "hotspot",
+      "31": "hotspot",
+      "32": "hotspot",
+      "65": "hotspot",
+      "58": "hotspot",
+      "42": "solar_panel",
+      "5": "hotspot"
+    },
+    "train_0171": {
+      "1": "hotspot"
+    },
+    "train_0172": {
+      "1": "solar_panel"
+    },
+    "train_0175": {
+      "5": "hotspot",
+      "6": "hotspot",
+      "34": "solar_panel",
+      "19": "solar_panel"
+    },
+    "train_0177": {
+      "1": "hotspot",
+      "24": "solar_panel",
+      "66": "solar_panel"
+    },
+    "train_0180": {
+      "2": "hotspot",
+      "8": "hotspot"
+    },
+    "train_0181": {
+      "3": "hotspot"
+    },
+    "train_0182": {
+      "6": "hotspot",
+      "10": "hotspot"
+    },
+    "train_0184": {
+      "8": "hotspot"
+    },
+    "train_0189": {
+      "1": "hotspot"
+    },
+    "train_0192": {
+      "2": "hotspot"
+    },
+    "train_0193": {
+      "57": "hotspot"
+    },
+    "train_0195": {
+      "8": "solar_panel",
+      "2": "solar_panel",
+      "25": "solar_panel"
+    },
+    "train_0199": {
+      "1": "hotspot"
+    },
+    "train_0200": {
+      "3": "hotspot",
+      "27": "hotspot"
+    },
+    "train_0201": {
+      "0": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0206": {
+      "74": "hotspot"
+    },
+    "train_0207": {
+      "68": "hotspot",
+      "31": "hotspot"
+    },
+    "train_0212": {
+      "8": "hotspot",
+      "17": "hotspot",
+      "14": "solar_panel"
+    },
+    "train_0213": {
+      "2": "hotspot"
+    },
+    "train_0214": {
+      "25": "hotspot",
+      "31": "hotspot",
+      "78": "hotspot",
+      "65": "hotspot",
+      "29": "solar_panel",
+      "72": "hotspot",
+      "75": "hotspot"
+    },
+    "train_0215": {
+      "65": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0218": {
+      "3": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0220": {
+      "3": "hotspot"
+    },
+    "train_0222": {
+      "3": "hotspot"
+    },
+    "train_0223": {
+      "1": "hotspot",
+      "7": "solar_panel",
+      "4": "hotspot",
+      "8": "hotspot",
+      "5": "solar_panel"
+    },
+    "train_0225": {
+      "29": "hotspot",
+      "62": "hotspot",
+      "15": "hotspot",
+      "23": "hotspot",
+      "32": "hotspot",
+      "36": "hotspot",
+      "25": "solar_panel",
+      "21": "hotspot",
+      "33": "hotspot",
+      "16": "hotspot"
+    },
+    "train_0227": {
+      "3": "solar_panel",
+      "8": "solar_panel",
+      "4": "hotspot",
+      "6": "hotspot",
+      "7": "solar_panel",
+      "5": "hotspot"
+    },
+    "train_0228": {
+      "1": "hotspot"
+    },
+    "train_0229": {
+      "1": "hotspot"
+    },
+    "train_0230": {
+      "3": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0231": {
+      "7": "hotspot"
+    },
+    "train_0234": {
+      "2": "hotspot"
+    },
+    "train_0235": {
+      "1": "hotspot"
+    },
+    "train_0236": {
+      "8": "hotspot"
+    },
+    "train_0237": {
+      "0": "hotspot"
+    },
+    "train_0238": {
+      "4": "hotspot"
+    },
+    "train_0239": {
+      "8": "hotspot"
+    },
+    "train_0242": {
+      "1": "hotspot"
+    },
+    "train_0243": {
+      "43": "hotspot"
+    },
+    "train_0244": {
+      "7": "hotspot"
+    },
+    "train_0245": {
+      "33": "hotspot"
+    },
+    "train_0246": {
+      "4": "hotspot"
+    },
+    "train_0248": {
+      "5": "hotspot",
+      "2": "hotspot",
+      "3": "solar_panel"
+    },
+    "train_0249": {
+      "46": "hotspot"
+    },
+    "train_0250": {
+      "0": "hotspot"
+    },
+    "train_0251": {
+      "46": "hotspot"
+    },
+    "train_0253": {
+      "10": "hotspot",
+      "8": "solar_panel",
+      "2": "hotspot",
+      "3": "solar_panel"
+    },
+    "train_0257": {
+      "7": "hotspot"
+    },
+    "train_0259": {
+      "7": "hotspot"
+    },
+    "train_0260": {
+      "1": "hotspot"
+    },
+    "train_0262": {
+      "7": "hotspot"
+    },
+    "train_0263": {
+      "8": "hotspot",
+      "21": "hotspot"
+    },
+    "train_0265": {
+      "9": "hotspot",
+      "3": "hotspot",
+      "8": "hotspot",
+      "5": "solar_panel",
+      "10": "hotspot",
+      "7": "hotspot",
+      "4": "solar_panel"
+    },
+    "train_0266": {
+      "7": "hotspot",
+      "4": "solar_panel"
+    },
+    "train_0267": {
+      "7": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0268": {
+      "46": "hotspot",
+      "55": "hotspot"
+    },
+    "train_0269": {
+      "12": "hotspot",
+      "59": "hotspot"
+    },
+    "train_0270": {
+      "3": "hotspot"
+    },
+    "train_0271": {
+      "2": "hotspot",
+      "3": "solar_panel"
+    },
+    "train_0272": {
+      "6": "hotspot",
+      "3": "hotspot"
+    },
+    "train_0275": {
+      "7": "hotspot"
+    },
+    "train_0278": {
+      "4": "hotspot"
+    },
+    "train_0279": {
+      "2": "hotspot"
+    },
+    "train_0280": {
+      "8": "hotspot"
+    },
+    "train_0281": {
+      "1": "solar_panel",
+      "3": "hotspot"
+    },
+    "train_0282": {
+      "4": "hotspot"
+    },
+    "train_0283": {
+      "17": "hotspot"
+    },
+    "train_0285": {
+      "8": "hotspot"
+    },
+    "train_0286": {
+      "4": "hotspot",
+      "53": "hotspot",
+      "48": "hotspot"
+    },
+    "train_0287": {
+      "3": "hotspot",
+      "2": "hotspot",
+      "6": "hotspot",
+      "7": "hotspot",
+      "11": "hotspot",
+      "10": "hotspot",
+      "5": "hotspot",
+      "17": "solar_panel",
+      "16": "hotspot",
+      "15": "hotspot"
+    },
+    "train_0292": {
+      "0": "solar_panel",
+      "4": "hotspot"
+    },
+    "train_0293": {
+      "7": "hotspot"
+    },
+    "train_0294": {
+      "2": "solar_panel"
+    },
+    "train_0296": {
+      "21": "hotspot",
+      "30": "solar_panel",
+      "5": "solar_panel",
+      "13": "solar_panel"
+    },
+    "train_0297": {
+      "0": "hotspot"
+    },
+    "train_0300": {
+      "1": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0301": {
+      "7": "hotspot",
+      "11": "hotspot",
+      "9": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0303": {
+      "0": "hotspot"
+    },
+    "train_0304": {
+      "70": "hotspot"
+    },
+    "train_0305": {
+      "43": "hotspot"
+    },
+    "train_0306": {
+      "6": "hotspot",
+      "11": "solar_panel",
+      "3": "solar_panel",
+      "1": "solar_panel",
+      "15": "hotspot"
+    },
+    "train_0307": {
+      "2": "hotspot"
+    },
+    "train_0308": {
+      "43": "hotspot"
+    },
+    "train_0310": {
+      "1": "solar_panel",
+      "4": "hotspot"
+    },
+    "train_0311": {
+      "15": "solar_panel",
+      "18": "hotspot",
+      "19": "solar_panel"
+    },
+    "train_0312": {
+      "1": "hotspot"
+    },
+    "train_0314": {
+      "5": "hotspot"
+    },
+    "train_0315": {
+      "47": "hotspot",
+      "24": "hotspot",
+      "30": "hotspot",
+      "2": "hotspot",
+      "28": "hotspot",
+      "10": "hotspot",
+      "1": "hotspot",
+      "33": "hotspot",
+      "22": "hotspot",
+      "7": "hotspot",
+      "27": "hotspot",
+      "58": "hotspot",
+      "32": "hotspot"
+    },
+    "train_0316": {
+      "0": "hotspot"
+    },
+    "train_0318": {
+      "4": "hotspot"
+    },
+    "train_0319": {
+      "33": "hotspot"
+    },
+    "train_0321": {
+      "2": "solar_panel"
+    },
+    "train_0323": {
+      "7": "hotspot"
+    },
+    "train_0325": {
+      "2": "hotspot"
+    },
+    "train_0327": {
+      "1": "hotspot"
+    },
+    "train_0328": {
+      "1": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0332": {
+      "8": "solar_panel",
+      "9": "hotspot",
+      "3": "hotspot",
+      "2": "solar_panel"
+    },
+    "train_0334": {
+      "35": "hotspot"
+    },
+    "train_0335": {
+      "0": "hotspot"
+    },
+    "train_0338": {
+      "0": "hotspot",
+      "1": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0339": {
+      "0": "hotspot"
+    },
+    "train_0340": {
+      "63": "hotspot"
+    },
+    "train_0344": {
+      "0": "hotspot"
+    },
+    "train_0346": {
+      "2": "solar_panel",
+      "6": "hotspot"
+    },
+    "train_0349": {
+      "4": "hotspot"
+    },
+    "train_0351": {
+      "3": "hotspot"
+    },
+    "train_0352": {
+      "26": "hotspot",
+      "51": "hotspot"
+    },
+    "train_0353": {
+      "7": "solar_panel"
+    },
+    "train_0357": {
+      "1": "hotspot"
+    },
+    "train_0358": {
+      "7": "hotspot"
+    },
+    "train_0359": {
+      "33": "hotspot"
+    },
+    "train_0360": {
+      "2": "hotspot",
+      "16": "hotspot",
+      "7": "hotspot",
+      "4": "solar_panel",
+      "9": "hotspot",
+      "10": "solar_panel",
+      "12": "solar_panel",
+      "5": "solar_panel"
+    },
+    "train_0361": {
+      "0": "hotspot",
+      "2": "solar_panel"
+    },
+    "train_0364": {
+      "48": "hotspot",
+      "59": "hotspot",
+      "39": "solar_panel",
+      "24": "hotspot",
+      "30": "solar_panel",
+      "0": "hotspot",
+      "53": "hotspot",
+      "3": "hotspot",
+      "11": "hotspot",
+      "63": "hotspot",
+      "23": "hotspot",
+      "8": "solar_panel",
+      "2": "hotspot",
+      "14": "hotspot"
+    },
+    "train_0365": {
+      "6": "hotspot"
+    },
+    "train_0366": {
+      "68": "hotspot"
+    },
+    "train_0369": {
+      "47": "hotspot"
+    },
+    "train_0371": {
+      "7": "solar_panel",
+      "1": "hotspot",
+      "2": "hotspot",
+      "5": "solar_panel",
+      "6": "hotspot",
+      "11": "hotspot",
+      "9": "solar_panel",
+      "10": "solar_panel"
+    },
+    "train_0372": {
+      "3": "hotspot",
+      "8": "hotspot"
+    },
+    "train_0375": {
+      "6": "hotspot"
+    },
+    "train_0380": {
+      "3": "hotspot"
+    },
+    "train_0382": {
+      "1": "hotspot"
+    },
+    "train_0387": {
+      "2": "hotspot",
+      "1": "hotspot",
+      "11": "hotspot",
+      "3": "hotspot",
+      "7": "hotspot",
+      "4": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0388": {
+      "2": "hotspot",
+      "27": "hotspot"
+    },
+    "train_0390": {
+      "6": "hotspot",
+      "3": "hotspot"
+    },
+    "train_0391": {
+      "7": "hotspot"
+    },
+    "train_0398": {
+      "1": "hotspot"
+    },
+    "train_0401": {
+      "1": "hotspot",
+      "10": "hotspot"
+    },
+    "train_0402": {
+      "3": "hotspot",
+      "4": "solar_panel",
+      "10": "hotspot",
+      "7": "solar_panel"
+    },
+    "train_0404": {
+      "46": "hotspot"
+    },
+    "train_0405": {
+      "6": "hotspot",
+      "8": "hotspot"
+    },
+    "train_0408": {
+      "6": "hotspot",
+      "1": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0409": {
+      "0": "hotspot"
+    },
+    "train_0410": {
+      "7": "hotspot"
+    },
+    "train_0412": {
+      "37": "hotspot",
+      "60": "hotspot",
+      "57": "hotspot",
+      "43": "hotspot",
+      "13": "hotspot",
+      "5": "hotspot",
+      "7": "hotspot",
+      "62": "hotspot",
+      "56": "hotspot",
+      "46": "hotspot",
+      "9": "hotspot",
+      "51": "hotspot",
+      "52": "hotspot",
+      "50": "hotspot"
+    },
+    "train_0414": {
+      "1": "hotspot"
+    },
+    "train_0413": {
+      "2": "solar_panel",
+      "4": "hotspot",
+      "0": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0416": {
+      "57": "hotspot"
+    },
+    "train_0419": {
+      "6": "hotspot"
+    },
+    "train_0420": {
+      "0": "hotspot"
+    },
+    "train_0422": {
+      "4": "hotspot",
+      "2": "solar_panel",
+      "6": "solar_panel"
+    },
+    "train_0423": {
+      "11": "hotspot",
+      "0": "hotspot",
+      "9": "hotspot",
+      "6": "hotspot",
+      "4": "hotspot"
+    },
+    "train_0424": {
+      "6": "hotspot"
+    },
+    "train_0425": {
+      "13": "hotspot",
+      "12": "hotspot",
+      "9": "hotspot",
+      "14": "hotspot",
+      "10": "hotspot",
+      "8": "solar_panel",
+      "5": "hotspot",
+      "2": "solar_panel",
+      "6": "solar_panel"
+    },
+    "train_0426": {
+      "1": "hotspot"
+    },
+    "train_0427": {
+      "4": "hotspot",
+      "2": "solar_panel",
+      "6": "hotspot"
+    },
+    "train_0428": {
+      "42": "hotspot"
+    },
+    "train_0430": {
+      "36": "hotspot"
+    },
+    "train_0431": {
+      "1": "hotspot"
+    },
+    "train_0433": {
+      "10": "hotspot"
+    },
+    "train_0435": {
+      "6": "hotspot"
+    },
+    "train_0436": {
+      "0": "hotspot"
+    },
+    "train_0439": {
+      "1": "hotspot",
+      "36": "hotspot",
+      "25": "hotspot"
+    },
+    "train_0440": {
+      "68": "hotspot",
+      "21": "hotspot",
+      "65": "hotspot"
+    },
+    "train_0443": {
+      "5": "hotspot",
+      "4": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0444": {
+      "1": "hotspot"
+    },
+    "train_0445": {
+      "2": "hotspot"
+    },
+    "train_0448": {
+      "1": "hotspot"
+    },
+    "train_0451": {
+      "1": "hotspot",
+      "16": "solar_panel",
+      "22": "solar_panel",
+      "6": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0453": {
+      "7": "hotspot"
+    },
+    "train_0455": {
+      "7": "hotspot"
+    },
+    "train_0457": {
+      "0": "hotspot"
+    },
+    "train_0459": {
+      "9": "hotspot",
+      "5": "hotspot",
+      "1": "hotspot",
+      "3": "hotspot",
+      "4": "solar_panel",
+      "8": "solar_panel"
+    },
+    "train_0460": {
+      "2": "hotspot"
+    },
+    "train_0461": {
+      "2": "hotspot"
+    },
+    "train_0466": {
+      "94": "hotspot"
+    },
+    "train_0467": {
+      "4": "hotspot",
+      "11": "solar_panel",
+      "12": "solar_panel",
+      "14": "solar_panel",
+      "1": "solar_panel",
+      "8": "hotspot",
+      "9": "hotspot"
+    },
+    "train_0468": {
+      "66": "hotspot"
+    },
+    "train_0470": {
+      "7": "hotspot"
+    },
+    "train_0472": {
+      "2": "hotspot",
+      "4": "hotspot"
+    },
+    "train_0473": {
+      "72": "hotspot"
+    },
+    "train_0475": {
+      "4": "hotspot"
+    },
+    "train_0476": {
+      "69": "hotspot"
+    },
+    "train_0477": {
+      "3": "hotspot"
+    },
+    "train_0478": {
+      "3": "hotspot"
+    },
+    "train_0479": {
+      "1": "hotspot",
+      "0": "solar_panel"
+    },
+    "train_0481": {
+      "22": "hotspot",
+      "3": "hotspot",
+      "6": "hotspot",
+      "21": "hotspot",
+      "46": "hotspot",
+      "50": "hotspot",
+      "44": "hotspot",
+      "37": "hotspot",
+      "43": "hotspot",
+      "24": "hotspot",
+      "28": "solar_panel",
+      "10": "hotspot",
+      "30": "solar_panel",
+      "20": "hotspot",
+      "42": "solar_panel",
+      "40": "hotspot",
+      "53": "hotspot",
+      "38": "hotspot",
+      "9": "hotspot",
+      "11": "hotspot",
+      "34": "solar_panel"
+    },
+    "train_0483": {
+      "32": "hotspot",
+      "65": "hotspot",
+      "21": "hotspot"
+    },
+    "train_0485": {
+      "1": "hotspot"
+    },
+    "train_0486": {
+      "52": "hotspot",
+      "36": "hotspot",
+      "40": "solar_panel",
+      "45": "hotspot",
+      "25": "hotspot"
+    },
+    "train_0487": {
+      "8": "hotspot"
+    },
+    "train_0488": {
+      "0": "hotspot",
+      "2": "hotspot",
+      "7": "solar_panel"
+    },
+    "train_0492": {
+      "4": "hotspot",
+      "0": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0494": {
+      "28": "hotspot",
+      "32": "hotspot"
+    },
+    "train_0495": {
+      "1": "hotspot"
+    },
+    "train_0496": {
+      "0": "hotspot"
+    },
+    "train_0497": {
+      "58": "hotspot",
+      "5": "hotspot",
+      "12": "hotspot",
+      "10": "hotspot",
+      "45": "hotspot",
+      "36": "hotspot",
+      "42": "hotspot",
+      "20": "hotspot",
+      "26": "hotspot",
+      "33": "hotspot",
+      "48": "solar_panel",
+      "18": "hotspot",
+      "8": "solar_panel",
+      "32": "hotspot",
+      "3": "hotspot",
+      "13": "solar_panel",
+      "14": "hotspot",
+      "29": "hotspot",
+      "53": "hotspot",
+      "21": "hotspot",
+      "15": "hotspot"
+    },
+    "train_0498": {
+      "0": "hotspot",
+      "1": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0500": {
+      "52": "hotspot",
+      "34": "hotspot",
+      "31": "hotspot"
+    },
+    "train_0502": {
+      "35": "hotspot"
+    },
+    "train_0508": {
+      "0": "hotspot"
+    },
+    "train_0510": {
+      "2": "hotspot"
+    },
+    "train_0513": {
+      "37": "hotspot"
+    },
+    "train_0514": {
+      "6": "hotspot"
+    },
+    "train_0517": {
+      "3": "hotspot"
+    },
+    "train_0521": {
+      "1": "hotspot"
+    },
+    "train_0522": {
+      "4": "hotspot"
+    },
+    "train_0009": {
+      "61": "hotspot"
+    },
+    "train_0065": {
+      "1": "hotspot"
+    },
+    "train_0143": {
+      "0": "solar_panel"
+    },
+    "train_0159": {
+      "52": "hotspot"
+    },
+    "train_0204": {
+      "48": "hotspot"
+    },
+    "train_0216": {
+      "61": "hotspot"
+    },
+    "train_0240": {
+      "91": "hotspot"
+    },
+    "train_0274": {
+      "81": "hotspot"
+    },
+    "train_0288": {
+      "28": "hotspot"
+    },
+    "train_0329": {
+      "94": "hotspot"
+    },
+    "train_0331": {
+      "11": "hotspot"
+    },
+    "train_0356": {
+      "78": "hotspot"
+    },
+    "train_0452": {
+      "59": "hotspot"
+    },
+    "train_0524": {
+      "6": "hotspot",
+      "84": "hotspot",
+      "73": "hotspot"
+    },
+    "train_0526": {
+      "70": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0527": {
+      "38": "hotspot"
+    },
+    "train_0528": {
+      "5": "hotspot"
+    },
+    "train_0529": {
+      "0": "hotspot"
+    },
+    "train_0530": {
+      "63": "solar_panel",
+      "43": "hotspot",
+      "26": "hotspot",
+      "60": "solar_panel",
+      "79": "hotspot",
+      "51": "solar_panel",
+      "44": "solar_panel"
+    },
+    "train_0533": {
+      "6": "hotspot",
+      "36": "hotspot",
+      "7": "hotspot",
+      "2": "hotspot",
+      "57": "hotspot",
+      "20": "hotspot",
+      "58": "hotspot",
+      "11": "hotspot",
+      "61": "hotspot",
+      "55": "hotspot",
+      "28": "hotspot",
+      "4": "hotspot",
+      "62": "hotspot",
+      "44": "hotspot",
+      "31": "hotspot",
+      "0": "hotspot",
+      "32": "hotspot",
+      "27": "hotspot",
+      "38": "hotspot"
+    },
+    "train_0536": {
+      "3": "hotspot"
+    },
+    "train_0538": {
+      "8": "hotspot"
+    },
+    "train_0542": {
+      "1": "hotspot"
+    },
+    "train_0543": {
+      "46": "hotspot"
+    },
+    "train_0544": {
+      "3": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0546": {
+      "92": "exclude",
+      "91": "exclude",
+      "96": "exclude",
+      "94": "exclude",
+      "97": "exclude",
+      "86": "exclude",
+      "88": "exclude",
+      "89": "exclude",
+      "95": "exclude"
+    },
+    "train_0547": {
+      "7": "hotspot"
+    },
+    "train_0549": {
+      "17": "hotspot",
+      "6": "hotspot",
+      "14": "hotspot",
+      "8": "solar_panel",
+      "15": "solar_panel",
+      "0": "solar_panel",
+      "3": "solar_panel",
+      "7": "solar_panel",
+      "5": "hotspot",
+      "4": "hotspot"
+    },
+    "train_0551": {
+      "14": "hotspot"
+    },
+    "train_0552": {
+      "0": "hotspot"
+    },
+    "train_0553": {
+      "1": "hotspot"
+    },
+    "train_0554": {
+      "13": "hotspot",
+      "8": "hotspot",
+      "5": "hotspot",
+      "3": "hotspot",
+      "10": "hotspot",
+      "9": "hotspot",
+      "12": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0555": {
+      "2": "hotspot",
+      "3": "hotspot",
+      "1": "solar_panel",
+      "4": "solar_panel",
+      "0": "hotspot"
+    },
+    "train_0556": {
+      "7": "hotspot",
+      "60": "hotspot"
+    },
+    "train_0557": {
+      "2": "hotspot"
+    },
+    "train_0558": {
+      "2": "hotspot",
+      "37": "hotspot"
+    },
+    "train_0559": {
+      "39": "hotspot"
+    },
+    "train_0563": {
+      "46": "hotspot"
+    },
+    "train_0566": {
+      "8": "solar_panel",
+      "4": "hotspot",
+      "6": "solar_panel",
+      "5": "hotspot",
+      "2": "solar_panel"
+    },
+    "train_0568": {
+      "4": "hotspot"
+    },
+    "train_0569": {
+      "65": "hotspot",
+      "6": "hotspot",
+      "42": "hotspot",
+      "17": "solar_panel",
+      "56": "solar_panel",
+      "51": "hotspot",
+      "60": "solar_panel",
+      "14": "hotspot"
+    },
+    "train_0570": {
+      "54": "hotspot"
+    },
+    "train_0571": {
+      "7": "hotspot"
+    },
+    "train_0574": {
+      "2": "hotspot",
+      "5": "solar_panel",
+      "10": "solar_panel",
+      "6": "hotspot"
+    },
+    "train_0575": {
+      "43": "hotspot"
+    },
+    "train_0579": {
+      "31": "hotspot"
+    },
+    "train_0580": {
+      "40": "hotspot"
+    },
+    "train_0581": {
+      "6": "hotspot"
+    },
+    "train_0582": {
+      "39": "hotspot",
+      "47": "hotspot"
+    },
+    "train_0583": {
+      "25": "hotspot",
+      "21": "hotspot"
+    },
+    "train_0584": {
+      "30": "hotspot"
+    },
+    "train_0586": {
+      "13": "hotspot"
+    },
+    "train_0587": {
+      "30": "hotspot",
+      "73": "solar_panel"
+    },
+    "train_0589": {
+      "13": "hotspot"
+    },
+    "train_0590": {
+      "9": "hotspot",
+      "10": "hotspot",
+      "4": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0597": {
+      "6": "hotspot",
+      "0": "hotspot",
+      "4": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0598": {
+      "5": "hotspot"
+    },
+    "train_0599": {
+      "2": "hotspot",
+      "6": "hotspot",
+      "4": "hotspot",
+      "7": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0600": {
+      "4": "hotspot"
+    },
+    "train_0602": {
+      "3": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0603": {
+      "4": "hotspot"
+    },
+    "train_0604": {
+      "3": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0605": {
+      "0": "hotspot"
+    },
+    "train_0606": {
+      "94": "hotspot"
+    },
+    "train_0607": {
+      "1": "hotspot"
+    },
+    "train_0609": {
+      "35": "hotspot"
+    },
+    "train_0611": {
+      "35": "hotspot"
+    },
+    "train_0612": {
+      "39": "hotspot",
+      "5": "hotspot",
+      "22": "hotspot",
+      "21": "hotspot",
+      "27": "hotspot",
+      "10": "hotspot",
+      "7": "hotspot",
+      "58": "hotspot",
+      "59": "hotspot",
+      "53": "hotspot",
+      "38": "solar_panel",
+      "60": "hotspot",
+      "26": "solar_panel",
+      "19": "hotspot"
+    },
+    "train_0613": {
+      "61": "hotspot"
+    },
+    "train_0614": {
+      "20": "hotspot"
+    },
+    "train_0617": {
+      "6": "hotspot"
+    },
+    "train_0622": {
+      "49": "hotspot",
+      "57": "hotspot",
+      "69": "hotspot",
+      "67": "hotspot",
+      "74": "hotspot",
+      "27": "hotspot",
+      "10": "hotspot",
+      "43": "hotspot",
+      "62": "hotspot",
+      "71": "hotspot",
+      "14": "hotspot"
+    },
+    "train_0627": {
+      "0": "hotspot"
+    },
+    "train_0628": {
+      "44": "hotspot",
+      "51": "hotspot",
+      "35": "hotspot",
+      "7": "hotspot",
+      "38": "hotspot",
+      "42": "hotspot",
+      "39": "hotspot",
+      "37": "hotspot",
+      "36": "hotspot",
+      "63": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0629": {
+      "15": "hotspot",
+      "9": "solar_panel",
+      "8": "solar_panel"
+    },
+    "train_0630": {
+      "34": "hotspot"
+    },
+    "train_0632": {
+      "28": "hotspot"
+    },
+    "train_0633": {
+      "0": "hotspot"
+    },
+    "train_0636": {
+      "4": "hotspot"
+    },
+    "train_0637": {
+      "5": "solar_panel"
+    },
+    "train_0638": {
+      "9": "hotspot"
+    },
+    "train_0639": {
+      "50": "hotspot"
+    },
+    "train_0641": {
+      "67": "hotspot"
+    },
+    "train_0643": {
+      "0": "hotspot",
+      "1": "solar_panel"
+    },
+    "train_0644": {
+      "0": "hotspot"
+    },
+    "train_0645": {
+      "6": "hotspot"
+    },
+    "train_0647": {
+      "58": "hotspot",
+      "61": "hotspot",
+      "21": "hotspot"
+    },
+    "train_0648": {
+      "4": "hotspot"
+    },
+    "train_0649": {
+      "41": "hotspot"
+    },
+    "train_0650": {
+      "12": "hotspot",
+      "8": "solar_panel",
+      "14": "solar_panel",
+      "13": "hotspot",
+      "4": "solar_panel",
+      "1": "hotspot"
+    },
+    "train_0651": {
+      "2": "hotspot"
+    },
+    "train_0652": {
+      "1": "hotspot"
+    },
+    "train_0654": {
+      "7": "hotspot"
+    },
+    "train_0657": {
+      "8": "solar_panel",
+      "7": "solar_panel"
+    },
+    "train_0662": {
+      "2": "hotspot",
+      "24": "hotspot"
+    },
+    "train_0664": {
+      "3": "hotspot"
+    },
+    "train_0667": {
+      "7": "hotspot"
+    },
+    "train_0668": {
+      "28": "hotspot"
+    },
+    "train_0670": {
+      "34": "hotspot"
+    },
+    "train_0671": {
+      "7": "hotspot"
+    },
+    "train_0673": {
+      "5": "hotspot"
+    },
+    "train_0675": {
+      "0": "hotspot",
+      "1": "hotspot",
+      "3": "solar_panel"
+    },
+    "train_0674": {
+      "7": "solar_panel",
+      "0": "solar_panel",
+      "1": "solar_panel"
+    },
+    "train_0676": {
+      "2": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0679": {
+      "5": "hotspot",
+      "1": "hotspot",
+      "8": "hotspot",
+      "14": "hotspot",
+      "19": "hotspot",
+      "20": "hotspot",
+      "13": "solar_panel",
+      "12": "hotspot",
+      "10": "solar_panel",
+      "17": "hotspot",
+      "15": "solar_panel",
+      "2": "solar_panel",
+      "0": "solar_panel",
+      "16": "solar_panel"
+    },
+    "train_0680": {
+      "3": "hotspot",
+      "5": "solar_panel",
+      "1": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0681": {
+      "0": "hotspot"
+    },
+    "train_0682": {
+      "5": "hotspot"
+    },
+    "train_0683": {
+      "69": "hotspot",
+      "16": "hotspot"
+    },
+    "train_0685": {
+      "1": "hotspot"
+    },
+    "train_0687": {
+      "6": "hotspot",
+      "13": "solar_panel",
+      "5": "hotspot",
+      "7": "solar_panel",
+      "4": "hotspot",
+      "12": "hotspot",
+      "9": "hotspot",
+      "15": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0688": {
+      "18": "hotspot",
+      "42": "hotspot"
+    },
+    "train_0690": {
+      "3": "hotspot"
+    },
+    "train_0691": {
+      "1": "hotspot"
+    },
+    "train_0692": {
+      "13": "hotspot",
+      "11": "solar_panel",
+      "17": "hotspot",
+      "12": "hotspot",
+      "16": "hotspot"
+    },
+    "train_0693": {
+      "2": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0694": {
+      "1": "hotspot"
+    },
+    "train_0695": {
+      "41": "hotspot",
+      "52": "hotspot",
+      "13": "solar_panel",
+      "10": "hotspot",
+      "11": "hotspot",
+      "12": "solar_panel",
+      "48": "hotspot",
+      "53": "hotspot",
+      "57": "hotspot",
+      "60": "solar_panel",
+      "63": "solar_panel",
+      "58": "hotspot",
+      "61": "hotspot",
+      "55": "hotspot",
+      "51": "hotspot"
+    },
+    "train_0697": {
+      "2": "hotspot"
+    },
+    "train_0700": {
+      "1": "hotspot"
+    },
+    "train_0701": {
+      "7": "hotspot"
+    },
+    "train_0702": {
+      "0": "hotspot"
+    },
+    "train_0704": {
+      "30": "hotspot",
+      "69": "hotspot"
+    },
+    "train_0711": {
+      "79": "hotspot"
+    },
+    "train_0712": {
+      "84": "hotspot"
+    },
+    "train_0713": {
+      "43": "hotspot"
+    },
+    "train_0715": {
+      "3": "hotspot",
+      "26": "hotspot",
+      "64": "hotspot"
+    },
+    "train_0718": {
+      "5": "hotspot"
+    },
+    "train_0719": {
+      "10": "hotspot",
+      "1": "hotspot",
+      "5": "hotspot",
+      "6": "hotspot",
+      "0": "hotspot",
+      "13": "hotspot",
+      "8": "solar_panel",
+      "16": "hotspot",
+      "12": "hotspot",
+      "14": "hotspot",
+      "15": "solar_panel"
+    },
+    "train_0720": {
+      "2": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0721": {
+      "37": "hotspot"
+    },
+    "train_0723": {
+      "0": "hotspot",
+      "1": "hotspot"
+    },
+    "train_0725": {
+      "84": "hotspot",
+      "51": "hotspot",
+      "6": "hotspot",
+      "23": "hotspot",
+      "63": "hotspot",
+      "85": "hotspot",
+      "38": "hotspot",
+      "55": "solar_panel",
+      "78": "hotspot",
+      "74": "solar_panel",
+      "56": "hotspot",
+      "26": "hotspot",
+      "11": "hotspot",
+      "25": "solar_panel",
+      "54": "solar_panel",
+      "77": "hotspot"
+    },
+    "train_0726": {
+      "0": "hotspot"
+    },
+    "train_0727": {
+      "0": "hotspot"
+    },
+    "train_0729": {
+      "39": "hotspot",
+      "71": "solar_panel",
+      "45": "hotspot",
+      "72": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0730": {
+      "5": "hotspot",
+      "6": "hotspot",
+      "7": "hotspot"
+    },
+    "train_0731": {
+      "9": "hotspot",
+      "8": "solar_panel",
+      "14": "hotspot",
+      "10": "hotspot",
+      "13": "hotspot"
+    },
+    "train_0733": {
+      "0": "hotspot"
+    },
+    "train_0734": {
+      "2": "hotspot"
+    },
+    "train_0736": {
+      "4": "hotspot"
+    },
+    "train_0735": {
+      "8": "hotspot"
+    },
+    "train_0739": {
+      "1": "hotspot"
+    },
+    "train_0744": {
+      "11": "hotspot",
+      "72": "hotspot"
+    },
+    "train_0745": {
+      "7": "hotspot"
+    },
+    "train_0746": {
+      "0": "hotspot",
+      "3": "hotspot",
+      "2": "hotspot",
+      "1": "solar_panel"
+    },
+    "train_0747": {
+      "26": "hotspot",
+      "19": "solar_panel",
+      "37": "hotspot",
+      "0": "hotspot",
+      "61": "hotspot",
+      "66": "hotspot"
+    },
+    "train_0748": {
+      "57": "hotspot"
+    },
+    "train_0751": {
+      "7": "hotspot"
+    },
+    "train_0752": {
+      "0": "hotspot"
+    },
+    "train_0753": {
+      "50": "hotspot",
+      "10": "hotspot",
+      "46": "hotspot",
+      "33": "hotspot",
+      "52": "solar_panel",
+      "13": "hotspot",
+      "7": "hotspot",
+      "26": "hotspot",
+      "19": "hotspot",
+      "40": "hotspot",
+      "55": "hotspot",
+      "23": "hotspot",
+      "45": "hotspot",
+      "8": "solar_panel",
+      "58": "hotspot"
+    },
+    "train_0754": {
+      "7": "hotspot"
+    },
+    "train_0756": {
+      "0": "hotspot"
+    },
+    "train_0761": {
+      "0": "hotspot"
+    },
+    "train_0762": {
+      "36": "hotspot",
+      "57": "hotspot",
+      "22": "hotspot",
+      "14": "hotspot",
+      "32": "hotspot",
+      "10": "hotspot",
+      "19": "hotspot",
+      "43": "hotspot",
+      "17": "hotspot",
+      "62": "hotspot",
+      "51": "hotspot",
+      "0": "hotspot",
+      "59": "hotspot"
+    },
+    "train_0764": {
+      "50": "hotspot",
+      "69": "hotspot",
+      "71": "solar_panel"
+    },
+    "train_0765": {
+      "38": "hotspot"
+    },
+    "train_0766": {
+      "1": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0770": {
+      "51": "hotspot",
+      "41": "hotspot"
+    },
+    "train_0771": {
+      "0": "hotspot",
+      "32": "hotspot"
+    },
+    "train_0772": {
+      "3": "hotspot"
+    },
+    "train_0773": {
+      "0": "hotspot"
+    },
+    "train_0776": {
+      "12": "hotspot",
+      "10": "hotspot",
+      "4": "hotspot",
+      "9": "solar_panel",
+      "6": "solar_panel",
+      "0": "hotspot",
+      "7": "solar_panel",
+      "13": "solar_panel"
+    },
+    "train_0777": {
+      "7": "hotspot",
+      "65": "hotspot",
+      "60": "hotspot"
+    },
+    "train_0778": {
+      "4": "hotspot",
+      "64": "hotspot",
+      "26": "solar_panel"
+    },
+    "train_0779": {
+      "4": "hotspot"
+    },
+    "train_0781": {
+      "3": "hotspot"
+    },
+    "train_0785": {
+      "56": "hotspot",
+      "3": "hotspot"
+    },
+    "train_0786": {
+      "1": "hotspot"
+    },
+    "train_0788": {
+      "26": "hotspot",
+      "5": "hotspot",
+      "23": "hotspot",
+      "55": "hotspot",
+      "18": "hotspot",
+      "61": "hotspot",
+      "38": "solar_panel",
+      "50": "hotspot",
+      "12": "hotspot",
+      "34": "hotspot",
+      "33": "hotspot",
+      "40": "hotspot",
+      "58": "hotspot"
+    },
+    "train_0789": {
+      "6": "hotspot"
+    },
+    "train_0790": {
+      "1": "hotspot"
+    },
+    "train_0791": {
+      "6": "hotspot"
+    },
+    "train_0792": {
+      "4": "hotspot"
+    },
+    "train_0794": {
+      "12": "hotspot"
+    },
+    "train_0797": {
+      "31": "hotspot"
+    },
+    "train_0799": {
+      "0": "hotspot",
+      "3": "hotspot"
+    },
+    "train_0800": {
+      "5": "hotspot",
+      "11": "hotspot",
+      "8": "solar_panel",
+      "10": "hotspot"
+    },
+    "train_0801": {
+      "7": "hotspot"
+    },
+    "train_0802": {
+      "1": "hotspot"
+    },
+    "train_0803": {
+      "0": "hotspot"
+    },
+    "train_0807": {
+      "48": "hotspot",
+      "7": "hotspot",
+      "54": "hotspot",
+      "1": "hotspot",
+      "18": "hotspot",
+      "13": "hotspot",
+      "25": "hotspot",
+      "16": "hotspot",
+      "60": "hotspot",
+      "62": "hotspot",
+      "10": "hotspot"
+    },
+    "train_0810": {
+      "58": "hotspot",
+      "40": "hotspot"
+    },
+    "train_0813": {
+      "32": "hotspot",
+      "62": "hotspot"
+    },
+    "train_0814": {
+      "40": "hotspot",
+      "13": "hotspot",
+      "35": "hotspot",
+      "41": "hotspot",
+      "27": "hotspot",
+      "6": "hotspot",
+      "0": "hotspot",
+      "52": "solar_panel",
+      "50": "hotspot",
+      "36": "hotspot",
+      "10": "hotspot",
+      "22": "hotspot",
+      "39": "hotspot"
+    },
+    "train_0815": {
+      "76": "hotspot"
+    },
+    "train_0816": {
+      "0": "hotspot",
+      "45": "hotspot",
+      "62": "hotspot"
+    },
+    "train_0819": {
+      "2": "hotspot"
+    },
+    "train_0820": {
+      "13": "hotspot",
+      "26": "hotspot"
+    },
+    "train_0822": {
+      "6": "hotspot",
+      "58": "hotspot"
+    },
+    "train_0825": {
+      "11": "hotspot",
+      "14": "hotspot",
+      "3": "hotspot",
+      "4": "hotspot",
+      "5": "hotspot",
+      "8": "hotspot"
+    },
+    "train_0827": {
+      "44": "hotspot",
+      "21": "hotspot"
+    },
+    "train_0828": {
+      "65": "hotspot",
+      "8": "hotspot"
+    },
+    "train_0832": {
+      "2": "hotspot",
+      "5": "hotspot",
+      "9": "hotspot",
+      "0": "solar_panel",
+      "11": "hotspot"
+    },
+    "train_0833": {
+      "72": "hotspot",
+      "25": "hotspot",
+      "55": "hotspot",
+      "62": "hotspot",
+      "9": "hotspot"
+    },
+    "train_0836": {
+      "0": "hotspot"
+    },
+    "train_0839": {
+      "2": "hotspot"
+    },
+    "train_0840": {
+      "0": "hotspot"
+    },
+    "train_0841": {
+      "3": "hotspot"
+    },
+    "train_0843": {
+      "1": "hotspot"
+    },
+    "train_0844": {
+      "45": "hotspot"
+    },
+    "train_0846": {
+      "56": "hotspot"
+    },
+    "train_0847": {
+      "0": "hotspot",
+      "3": "solar_panel"
+    },
+    "train_0849": {
+      "0": "hotspot"
+    },
+    "train_0850": {
+      "5": "hotspot",
+      "8": "hotspot",
+      "4": "solar_panel"
+    },
+    "train_0852": {
+      "73": "hotspot"
+    },
+    "train_0856": {
+      "5": "hotspot",
+      "2": "hotspot",
+      "6": "hotspot",
+      "1": "hotspot",
+      "7": "solar_panel"
+    },
+    "train_0857": {
+      "0": "hotspot"
+    },
+    "train_0858": {
+      "70": "hotspot",
+      "22": "hotspot"
+    },
+    "train_0861": {
+      "3": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0863": {
+      "1": "hotspot"
+    },
+    "train_0864": {
+      "59": "hotspot",
+      "52": "hotspot",
+      "14": "hotspot",
+      "15": "hotspot",
+      "9": "hotspot",
+      "51": "hotspot",
+      "0": "solar_panel",
+      "30": "hotspot"
+    },
+    "train_0865": {
+      "9": "hotspot",
+      "3": "solar_panel",
+      "14": "hotspot",
+      "10": "hotspot",
+      "8": "hotspot"
+    },
+    "train_0868": {
+      "0": "hotspot"
+    },
+    "train_0869": {
+      "0": "hotspot"
+    },
+    "train_0870": {
+      "88": "hotspot"
+    },
+    "train_0871": {
+      "12": "hotspot"
+    },
+    "train_0873": {
+      "80": "hotspot"
+    },
+    "train_0874": {
+      "0": "hotspot"
+    },
+    "train_0876": {
+      "11": "hotspot"
+    },
+    "train_0877": {
+      "4": "hotspot",
+      "1": "hotspot",
+      "7": "hotspot",
+      "6": "hotspot",
+      "3": "hotspot",
+      "5": "hotspot",
+      "8": "hotspot"
+    },
+    "train_0878": {
+      "3": "hotspot",
+      "4": "hotspot"
+    },
+    "train_0879": {
+      "0": "hotspot"
+    },
+    "train_0880": {
+      "6": "hotspot",
+      "9": "hotspot",
+      "16": "hotspot",
+      "15": "hotspot",
+      "11": "hotspot",
+      "10": "solar_panel",
+      "0": "hotspot",
+      "4": "hotspot"
+    },
+    "train_0881": {
+      "90": "hotspot"
+    },
+    "train_0883": {
+      "38": "hotspot"
+    },
+    "train_0884": {
+      "1": "hotspot"
+    },
+    "train_0885": {
+      "2": "solar_panel",
+      "18": "solar_panel",
+      "11": "solar_panel",
+      "25": "hotspot",
+      "23": "solar_panel"
+    },
+    "train_0887": {
+      "1": "hotspot"
+    },
+    "train_0888": {
+      "0": "hotspot",
+      "6": "hotspot",
+      "16": "hotspot",
+      "14": "hotspot",
+      "2": "hotspot",
+      "10": "hotspot",
+      "9": "hotspot",
+      "8": "hotspot",
+      "11": "hotspot"
+    },
+    "train_0889": {
+      "6": "hotspot",
+      "4": "hotspot",
+      "1": "hotspot",
+      "8": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0890": {
+      "1": "hotspot"
+    },
+    "train_0891": {
+      "0": "hotspot"
+    },
+    "train_0892": {
+      "46": "hotspot",
+      "70": "hotspot",
+      "11": "hotspot"
+    },
+    "train_0893": {
+      "2": "hotspot",
+      "3": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0894": {
+      "0": "hotspot"
+    },
+    "train_0895": {
+      "1": "hotspot"
+    },
+    "train_0898": {
+      "7": "hotspot"
+    },
+    "train_0900": {
+      "63": "hotspot",
+      "6": "hotspot",
+      "8": "hotspot",
+      "10": "hotspot",
+      "26": "hotspot",
+      "16": "hotspot",
+      "34": "hotspot",
+      "65": "solar_panel",
+      "59": "hotspot",
+      "50": "hotspot",
+      "54": "hotspot"
+    },
+    "train_0902": {
+      "4": "hotspot",
+      "8": "hotspot",
+      "3": "hotspot"
+    },
+    "train_0905": {
+      "6": "hotspot",
+      "9": "hotspot"
+    },
+    "train_0906": {
+      "1": "hotspot"
+    },
+    "train_0907": {
+      "40": "hotspot"
+    },
+    "train_0909": {
+      "4": "hotspot",
+      "0": "hotspot",
+      "2": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0911": {
+      "61": "hotspot",
+      "60": "hotspot"
+    },
+    "train_0912": {
+      "13": "hotspot"
+    },
+    "train_0916": {
+      "15": "hotspot",
+      "11": "hotspot",
+      "9": "solar_panel",
+      "10": "hotspot",
+      "4": "solar_panel",
+      "1": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0917": {
+      "5": "hotspot"
+    },
+    "train_0918": {
+      "47": "hotspot"
+    },
+    "train_0924": {
+      "4": "hotspot"
+    },
+    "train_0927": {
+      "18": "hotspot",
+      "65": "hotspot",
+      "59": "hotspot"
+    },
+    "train_0928": {
+      "3": "hotspot",
+      "55": "solar_panel"
+    },
+    "train_0931": {
+      "6": "hotspot",
+      "2": "hotspot",
+      "5": "hotspot",
+      "3": "solar_panel",
+      "7": "hotspot"
+    },
+    "train_0933": {
+      "4": "solar_panel"
+    },
+    "train_0935": {
+      "7": "hotspot"
+    },
+    "train_0936": {
+      "1": "hotspot"
+    },
+    "train_0938": {
+      "10": "hotspot",
+      "3": "solar_panel",
+      "6": "hotspot",
+      "0": "solar_panel"
+    },
+    "train_0939": {
+      "0": "hotspot"
+    },
+    "train_0942": {
+      "42": "hotspot"
+    },
+    "train_0946": {
+      "68": "hotspot",
+      "27": "hotspot",
+      "15": "hotspot",
+      "29": "hotspot",
+      "20": "hotspot",
+      "73": "hotspot"
+    },
+    "train_0948": {
+      "5": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0949": {
+      "57": "hotspot"
+    },
+    "train_0950": {
+      "14": "hotspot",
+      "28": "solar_panel"
+    },
+    "train_0951": {
+      "1": "hotspot"
+    },
+    "train_0952": {
+      "38": "hotspot"
+    },
+    "train_0954": {
+      "57": "hotspot"
+    },
+    "train_0955": {
+      "43": "hotspot",
+      "58": "hotspot",
+      "2": "hotspot",
+      "35": "hotspot",
+      "28": "hotspot",
+      "76": "hotspot"
+    },
+    "train_0958": {
+      "19": "hotspot"
+    },
+    "train_0963": {
+      "2": "hotspot",
+      "44": "hotspot",
+      "51": "hotspot"
+    },
+    "train_0964": {
+      "41": "hotspot",
+      "25": "hotspot",
+      "73": "hotspot",
+      "14": "hotspot",
+      "0": "hotspot",
+      "18": "hotspot"
+    },
+    "train_0966": {
+      "13": "hotspot",
+      "16": "hotspot",
+      "17": "hotspot",
+      "3": "hotspot",
+      "14": "hotspot",
+      "7": "solar_panel"
+    },
+    "train_0967": {
+      "1": "hotspot"
+    },
+    "train_0968": {
+      "4": "hotspot"
+    },
+    "train_0969": {
+      "3": "hotspot"
+    },
+    "train_0970": {
+      "0": "hotspot"
+    },
+    "train_0971": {
+      "2": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0972": {
+      "88": "hotspot"
+    },
+    "train_0973": {
+      "92": "hotspot"
+    },
+    "train_0974": {
+      "0": "hotspot",
+      "3": "hotspot"
+    },
+    "train_0975": {
+      "1": "hotspot"
+    },
+    "train_0976": {
+      "0": "hotspot"
+    },
+    "train_0978": {
+      "61": "hotspot",
+      "80": "hotspot"
+    },
+    "train_0979": {
+      "39": "hotspot",
+      "2": "hotspot",
+      "34": "hotspot",
+      "7": "hotspot",
+      "58": "hotspot",
+      "33": "hotspot",
+      "5": "hotspot",
+      "40": "hotspot"
+    },
+    "train_0981": {
+      "1": "hotspot",
+      "6": "solar_panel"
+    },
+    "train_0982": {
+      "7": "hotspot",
+      "9": "hotspot"
+    },
+    "train_0983": {
+      "2": "hotspot",
+      "3": "hotspot",
+      "5": "hotspot",
+      "0": "solar_panel",
+      "6": "hotspot"
+    },
+    "train_0984": {
+      "61": "hotspot"
+    },
+    "train_0985": {
+      "25": "hotspot",
+      "71": "hotspot"
+    },
+    "train_0986": {
+      "2": "hotspot"
+    },
+    "train_0988": {
+      "4": "hotspot",
+      "2": "hotspot",
+      "1": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0989": {
+      "5": "hotspot"
+    },
+    "train_0990": {
+      "2": "hotspot",
+      "5": "hotspot",
+      "10": "hotspot",
+      "0": "hotspot",
+      "1": "hotspot"
+    },
+    "train_0992": {
+      "2": "hotspot",
+      "7": "solar_panel"
+    },
+    "train_0995": {
+      "47": "hotspot"
+    },
+    "train_0996": {
+      "4": "hotspot"
+    },
+    "train_0997": {
+      "4": "hotspot"
+    },
+    "train_0999": {
+      "1": "hotspot"
+    },
+    "train_1001": {
+      "1": "hotspot",
+      "17": "hotspot"
+    },
+    "train_1002": {
+      "6": "hotspot",
+      "5": "hotspot",
+      "4": "hotspot",
+      "0": "hotspot",
+      "8": "hotspot"
+    },
+    "train_1003": {
+      "7": "hotspot",
+      "6": "solar_panel",
+      "8": "hotspot",
+      "4": "hotspot",
+      "1": "hotspot",
+      "5": "hotspot"
+    },
+    "train_1004": {
+      "0": "hotspot",
+      "14": "hotspot",
+      "2": "hotspot",
+      "17": "solar_panel",
+      "13": "hotspot"
+    },
+    "train_1005": {
+      "33": "hotspot",
+      "76": "hotspot",
+      "70": "hotspot"
+    },
+    "train_1006": {
+      "3": "hotspot",
+      "7": "solar_panel",
+      "8": "solar_panel"
+    },
+    "train_1007": {
+      "8": "hotspot"
+    },
+    "train_1009": {
+      "3": "hotspot",
+      "61": "hotspot",
+      "49": "hotspot",
+      "1": "hotspot"
+    },
+    "train_1013": {
+      "1": "hotspot",
+      "5": "hotspot",
+      "3": "hotspot",
+      "0": "hotspot",
+      "4": "solar_panel"
+    },
+    "train_1014": {
+      "1": "hotspot"
+    },
+    "train_1015": {
+      "42": "hotspot"
+    },
+    "train_1016": {
+      "7": "solar_panel"
+    },
+    "train_1018": {
+      "1": "hotspot",
+      "2": "hotspot",
+      "0": "hotspot"
+    },
+    "train_1019": {
+      "11": "hotspot",
+      "2": "solar_panel",
+      "7": "hotspot",
+      "6": "solar_panel",
+      "4": "solar_panel"
+    },
+    "train_1021": {
+      "45": "hotspot",
+      "63": "hotspot"
+    },
+    "train_1027": {
+      "8": "solar_panel",
+      "1": "hotspot",
+      "2": "hotspot",
+      "10": "hotspot"
+    },
+    "train_1029": {
+      "36": "hotspot",
+      "56": "hotspot",
+      "23": "hotspot"
+    },
+    "train_1030": {
+      "4": "hotspot"
+    },
+    "train_1031": {
+      "1": "hotspot"
+    },
+    "train_1032": {
+      "28": "hotspot",
+      "49": "hotspot",
+      "37": "hotspot",
+      "18": "hotspot",
+      "1": "hotspot",
+      "14": "hotspot"
+    },
+    "train_1033": {
+      "8": "solar_panel"
+    },
+    "train_1034": {
+      "0": "hotspot"
+    },
+    "train_1035": {
+      "0": "hotspot"
+    },
+    "train_1039": {
+      "7": "hotspot",
+      "30": "hotspot",
+      "5": "hotspot",
+      "13": "hotspot",
+      "18": "hotspot"
+    },
+    "train_1040": {
+      "2": "hotspot",
+      "35": "hotspot",
+      "14": "hotspot"
+    },
+    "train_1044": {
+      "47": "hotspot",
+      "14": "hotspot",
+      "36": "hotspot",
+      "57": "hotspot",
+      "38": "hotspot",
+      "13": "hotspot",
+      "12": "hotspot",
+      "6": "hotspot",
+      "1": "hotspot",
+      "42": "hotspot",
+      "31": "hotspot",
+      "20": "hotspot"
+    },
+    "train_0038": {
+      "2": "solar_panel"
+    },
+    "train_0006": {
+      "7": "solar_panel"
+    },
+    "train_0008": {
+      "94": "solar_panel"
+    },
+    "train_0020": {
+      "26": "solar_panel"
+    },
+    "train_0094": {
+      "6": "solar_panel"
+    },
+    "train_0100": {
+      "4": "solar_panel"
+    },
+    "train_0104": {
+      "0": "hotspot"
+    },
+    "train_0106": {
+      "0": "hotspot"
+    },
+    "train_0108": {
+      "5": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0111": {
+      "13": "solar_panel"
+    },
+    "train_0121": {
+      "14": "solar_panel"
+    },
+    "train_0150": {
+      "22": "hotspot"
+    },
+    "train_0164": {
+      "4": "hotspot",
+      "5": "solar_panel"
+    },
+    "train_0187": {
+      "0": "solar_panel"
+    },
+    "train_0196": {
+      "8": "solar_panel"
+    },
+    "train_0198": {
+      "5": "hotspot"
+    },
+    "train_0208": {
+      "5": "solar_panel"
+    },
+    "train_0209": {
+      "3": "hotspot"
+    },
+    "train_0256": {
+      "3": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0290": {
+      "94": "hotspot"
+    },
+    "train_0295": {
+      "12": "hotspot"
+    },
+    "train_0341": {
+      "1": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0343": {
+      "13": "hotspot"
+    },
+    "train_0345": {
+      "2": "solar_panel"
+    },
+    "train_0363": {
+      "3": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0379": {
+      "2": "hotspot"
+    },
+    "train_0385": {
+      "9": "hotspot"
+    },
+    "train_0386": {
+      "1": "solar_panel",
+      "0": "hotspot"
+    },
+    "train_0394": {
+      "5": "hotspot"
+    },
+    "train_0396": {
+      "3": "hotspot"
+    },
+    "train_0400": {
+      "3": "hotspot",
+      "2": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0403": {
+      "2": "solar_panel"
+    },
+    "train_0406": {
+      "1": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0407": {
+      "2": "solar_panel"
+    },
+    "train_0411": {
+      "2": "hotspot"
+    },
+    "train_0417": {
+      "2": "hotspot",
+      "0": "hotspot"
+    },
+    "train_0421": {
+      "3": "solar_panel"
+    },
+    "train_0432": {
+      "4": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0437": {
+      "3": "solar_panel"
+    },
+    "train_0438": {
+      "3": "hotspot",
+      "6": "hotspot",
+      "8": "solar_panel"
+    },
+    "train_0456": {
+      "5": "hotspot",
+      "4": "hotspot"
+    },
+    "train_0463": {
+      "6": "solar_panel"
+    },
+    "train_0469": {
+      "5": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0480": {
+      "9": "solar_panel"
+    },
+    "train_0482": {
+      "3": "solar_panel"
+    },
+    "train_0489": {
+      "3": "hotspot"
+    },
+    "train_0490": {
+      "0": "hotspot"
+    },
+    "train_0491": {
+      "3": "hotspot",
+      "1": "hotspot"
+    },
+    "train_0499": {
+      "9": "solar_panel"
+    },
+    "train_0505": {
+      "0": "solar_panel",
+      "1": "hotspot"
+    },
+    "train_0509": {
+      "1": "solar_panel"
+    },
+    "train_0512": {
+      "1": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0515": {
+      "75": "hotspot"
+    },
+    "train_0520": {
+      "22": "hotspot"
+    },
+    "train_0523": {
+      "0": "solar_panel"
+    },
+    "train_0525": {
+      "3": "hotspot"
+    },
+    "train_0534": {
+      "9": "solar_panel"
+    },
+    "train_0535": {
+      "9": "hotspot"
+    },
+    "train_0537": {
+      "7": "hotspot"
+    },
+    "train_0001": {
+      "6": "solar_panel"
+    },
+    "train_0550": {
+      "5": "hotspot"
+    },
+    "train_0564": {
+      "14": "exclude"
+    },
+    "train_0565": {
+      "5": "hotspot"
+    },
+    "train_0567": {
+      "6": "hotspot",
+      "5": "hotspot",
+      "2": "hotspot",
+      "9": "solar_panel",
+      "1": "hotspot"
+    },
+    "train_0572": {
+      "5": "hotspot"
+    },
+    "train_0577": {
+      "0": "hotspot",
+      "4": "hotspot"
+    },
+    "train_0578": {
+      "9": "hotspot"
+    },
+    "train_0588": {
+      "7": "solar_panel"
+    },
+    "train_0593": {
+      "1": "hotspot"
+    },
+    "train_0596": {
+      "9": "hotspot"
+    },
+    "train_0601": {
+      "1": "hotspot"
+    },
+    "train_0608": {
+      "4": "solar_panel"
+    },
+    "train_0610": {
+      "1": "hotspot"
+    },
+    "train_0615": {
+      "2": "hotspot"
+    },
+    "train_0616": {
+      "5": "hotspot"
+    },
+    "train_0618": {
+      "2": "hotspot"
+    },
+    "train_0619": {
+      "7": "hotspot"
+    },
+    "train_0621": {
+      "0": "solar_panel"
+    },
+    "train_0626": {
+      "1": "solar_panel"
+    },
+    "train_0640": {
+      "17": "hotspot",
+      "25": "hotspot"
+    },
+    "train_0642": {
+      "9": "hotspot"
+    },
+    "train_0646": {
+      "1": "solar_panel"
+    },
+    "train_0653": {
+      "12": "hotspot"
+    },
+    "train_0658": {
+      "9": "hotspot"
+    },
+    "train_0659": {
+      "0": "solar_panel"
+    },
+    "train_0660": {
+      "2": "hotspot"
+    },
+    "train_0661": {
+      "3": "hotspot"
+    },
+    "train_0663": {
+      "11": "hotspot",
+      "3": "solar_panel",
+      "16": "hotspot"
+    },
+    "train_0665": {
+      "2": "solar_panel"
+    },
+    "train_0666": {
+      "3": "hotspot"
+    },
+    "train_0669": {
+      "3": "solar_panel"
+    },
+    "train_0677": {
+      "2": "solar_panel",
+      "3": "hotspot",
+      "4": "hotspot",
+      "5": "solar_panel"
+    },
+    "train_0678": {
+      "3": "solar_panel"
+    },
+    "train_0686": {
+      "1": "hotspot",
+      "0": "solar_panel",
+      "6": "solar_panel"
+    },
+    "train_0689": {
+      "2": "hotspot"
+    },
+    "train_0699": {
+      "3": "hotspot",
+      "2": "solar_panel",
+      "5": "hotspot",
+      "6": "hotspot"
+    },
+    "train_0703": {
+      "1": "hotspot"
+    },
+    "train_0706": {
+      "9": "hotspot"
+    },
+    "train_0714": {
+      "1": "hotspot"
+    },
+    "train_0716": {
+      "2": "hotspot"
+    },
+    "train_0717": {
+      "5": "solar_panel"
+    },
+    "train_0728": {
+      "4": "hotspot"
+    },
+    "train_0732": {
+      "17": "hotspot"
+    },
+    "train_0737": {
+      "5": "hotspot"
+    },
+    "train_0738": {
+      "9": "hotspot"
+    },
+    "train_0742": {
+      "0": "hotspot",
+      "1": "hotspot",
+      "5": "hotspot"
+    },
+    "train_0749": {
+      "4": "solar_panel"
+    },
+    "train_0750": {
+      "4": "solar_panel"
+    },
+    "train_0757": {
+      "4": "hotspot",
+      "2": "hotspot"
+    },
+    "train_0758": {
+      "2": "hotspot"
+    },
+    "train_0760": {
+      "5": "hotspot"
+    },
+    "train_0763": {
+      "0": "hotspot"
+    },
+    "train_0767": {
+      "7": "hotspot"
+    },
+    "train_0768": {
+      "2": "hotspot"
+    },
+    "train_0774": {
+      "2": "hotspot"
+    },
+    "train_0780": {
+      "6": "hotspot"
+    },
+    "train_0795": {
+      "7": "hotspot"
+    },
+    "train_0796": {
+      "2": "solar_panel"
+    },
+    "train_0798": {
+      "4": "hotspot"
+    },
+    "train_0804": {
+      "7": "hotspot"
+    },
+    "train_0806": {
+      "1": "solar_panel"
+    },
+    "train_0812": {
+      "1": "solar_panel"
+    },
+    "train_0817": {
+      "4": "solar_panel"
+    },
+    "train_0823": {
+      "0": "hotspot"
+    },
+    "train_0826": {
+      "3": "hotspot"
+    },
+    "train_0829": {
+      "4": "solar_panel"
+    },
+    "train_0830": {
+      "0": "hotspot",
+      "1": "hotspot"
+    },
+    "train_0848": {
+      "3": "solar_panel"
+    },
+    "train_0851": {
+      "3": "solar_panel",
+      "2": "solar_panel"
+    },
+    "train_0862": {
+      "3": "hotspot"
+    },
+    "train_0866": {
+      "6": "hotspot"
+    },
+    "train_0886": {
+      "0": "solar_panel",
+      "2": "hotspot"
+    },
+    "train_0901": {
+      "9": "hotspot"
+    },
+    "train_0908": {
+      "2": "solar_panel"
+    },
+    "train_0913": {
+      "4": "hotspot"
+    },
+    "train_0915": {
+      "1": "hotspot"
+    },
+    "train_0923": {
+      "0": "solar_panel"
+    },
+    "train_0929": {
+      "6": "hotspot",
+      "1": "hotspot",
+      "3": "hotspot"
+    },
+    "train_0930": {
+      "2": "hotspot",
+      "1": "hotspot"
+    },
+    "train_0932": {
+      "9": "hotspot"
+    },
+    "train_0940": {
+      "3": "hotspot"
+    },
+    "train_0945": {
+      "1": "solar_panel"
+    },
+    "train_0947": {
+      "1": "hotspot"
+    },
+    "train_0957": {
+      "2": "hotspot",
+      "6": "solar_panel",
+      "5": "hotspot"
+    },
+    "train_0956": {
+      "4": "solar_panel"
+    },
+    "train_0959": {
+      "2": "hotspot"
+    },
+    "train_0960": {
+      "3": "hotspot"
+    },
+    "train_0965": {
+      "5": "hotspot"
+    },
+    "train_0980": {
+      "6": "hotspot"
+    },
+    "train_0993": {
+      "19": "hotspot"
+    },
+    "train_0994": {
+      "0": "solar_panel",
+      "2": "solar_panel"
+    },
+    "train_0998": {
+      "2": "solar_panel",
+      "0": "solar_panel"
+    },
+    "train_1000": {
+      "3": "solar_panel"
+    },
+    "train_1008": {
+      "2": "solar_panel"
+    },
+    "train_1010": {
+      "2": "solar_panel"
+    },
+    "train_1020": {
+      "0": "solar_panel"
+    },
+    "train_1022": {
+      "7": "hotspot",
+      "2": "hotspot",
+      "16": "hotspot"
+    },
+    "train_1023": {
+      "84": "hotspot",
+      "11": "hotspot",
+      "80": "hotspot"
+    },
+    "train_1024": {
+      "0": "solar_panel",
+      "1": "solar_panel",
+      "2": "solar_panel"
+    },
+    "train_1037": {
+      "5": "hotspot"
+    },
+    "train_1038": {
+      "7": "hotspot"
+    },
+    "train_1041": {
+      "3": "solar_panel"
+    },
+    "train_1042": {
+      "7": "hotspot"
+    },
+    "train_1043": {
+      "3": "solar_panel"
+    },
+    "train_1046": {
+      "3": "solar_panel",
+      "0": "solar_panel"
+    }
+  },
+  "starred": [
+    "train_0001",
+    "train_0002",
+    "train_0020",
+    "train_0026",
+    "train_0030",
+    "train_0039",
+    "train_0040",
+    "train_0045",
+    "train_0048",
+    "train_0053",
+    "train_0058",
+    "train_0069",
+    "train_0079",
+    "train_0083",
+    "train_0085",
+    "train_0087",
+    "train_0101",
+    "train_0102",
+    "train_0105",
+    "train_0107",
+    "train_0108",
+    "train_0110",
+    "train_0112",
+    "train_0114",
+    "train_0117",
+    "train_0118",
+    "train_0119",
+    "train_0123",
+    "train_0126",
+    "train_0127",
+    "train_0128",
+    "train_0132",
+    "train_0137",
+    "train_0143",
+    "train_0144",
+    "train_0152",
+    "train_0154",
+    "train_0155",
+    "train_0164",
+    "train_0165",
+    "train_0170",
+    "train_0171",
+    "train_0172",
+    "train_0174",
+    "train_0176",
+    "train_0179",
+    "train_0180",
+    "train_0181",
+    "train_0183",
+    "train_0184",
+    "train_0185",
+    "train_0187",
+    "train_0188",
+    "train_0189",
+    "train_0192",
+    "train_0194",
+    "train_0195",
+    "train_0196",
+    "train_0199",
+    "train_0202",
+    "train_0203",
+    "train_0205",
+    "train_0206",
+    "train_0208",
+    "train_0209",
+    "train_0212",
+    "train_0214",
+    "train_0217",
+    "train_0220",
+    "train_0222",
+    "train_0225",
+    "train_0227",
+    "train_0229",
+    "train_0230",
+    "train_0231",
+    "train_0234",
+    "train_0235",
+    "train_0236",
+    "train_0238",
+    "train_0239",
+    "train_0242",
+    "train_0246",
+    "train_0248",
+    "train_0250",
+    "train_0251",
+    "train_0254",
+    "train_0263",
+    "train_0265",
+    "train_0267",
+    "train_0272",
+    "train_0279",
+    "train_0280",
+    "train_0281",
+    "train_0282",
+    "train_0283",
+    "train_0287",
+    "train_0292",
+    "train_0296",
+    "train_0300",
+    "train_0306",
+    "train_0323",
+    "train_0324",
+    "train_0353",
+    "train_0360",
+    "train_0371",
+    "train_0372",
+    "train_0375",
+    "train_0380",
+    "train_0382",
+    "train_0390",
+    "train_0398",
+    "train_0401",
+    "train_0402",
+    "train_0404",
+    "train_0405",
+    "train_0410",
+    "train_0423",
+    "train_0425",
+    "train_0427",
+    "train_0443",
+    "train_0472",
+    "train_0479",
+    "train_0485",
+    "train_0486",
+    "train_0487",
+    "train_0492",
+    "train_0495",
+    "train_0530",
+    "train_0531",
+    "train_0654",
+    "train_0659",
+    "train_0674",
+    "train_0675",
+    "train_0676",
+    "train_0677",
+    "train_0679",
+    "train_0680",
+    "train_0695",
+    "train_0833",
+    "train_0853",
+    "train_0861",
+    "train_0898",
+    "train_0900",
+    "train_0902",
+    "train_0909",
+    "train_0912",
+    "train_0924",
+    "train_0946",
+    "train_0950",
+    "train_0958",
+    "train_0971",
+    "train_0974",
+    "train_0979",
+    "train_0981",
+    "train_0983",
+    "train_1003",
+    "train_1005",
+    "train_1006",
+    "train_1013",
+    "train_1016"
+  ]
+}

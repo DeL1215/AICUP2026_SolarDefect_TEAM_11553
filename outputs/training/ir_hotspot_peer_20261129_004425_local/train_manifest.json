@@ -1,0 +1,46 @@
+{
+  "args": {
+    "run_dir": "None",
+    "final_from": "None",
+    "epochs": "25",
+    "samples": "6400",
+    "batch": "64",
+    "lr": "0.0005",
+    "workers": "6",
+    "device": "0",
+    "seed": "42"
+  },
+  "policy": {
+    "scheme": "ir_hotspot_peer_relative_v2",
+    "size": 128,
+    "margin": 0.15,
+    "clip": [
+      -3.0,
+      10.0
+    ],
+    "c_floor": 3.0,
+    "gray": "native gray unchanged; ironbow color -> palette index (64^3 nearest table)",
+    "value": "(x - panel p50) / median_frame(p99 - p50); outside polygon 0",
+    "channels": "[value/4, value/4, polygon mask]",
+    "stats_pixels": "polygon eroded 3x3"
+  },
+  "val_groups": [
+    "G01",
+    "G03",
+    "G05",
+    "G10"
+  ],
+  "epochs": 25,
+  "peer_center": 2.81,
+  "holdout_run": "",
+  "train_panels": 23264,
+  "train_pos": 406,
+  "val_pos": 38,
+  "val_panels": 3437,
+  "sources_sha256": {
+    "training\\train_ir_hotspot_peer.py": "e180ce0c92e0e1bbb6f85bf1a37b4e5d81e5ce3389f83deece61932d61c3dcd8",
+    "inference\\detectors\\peer_input.py": "cef4af6d7747e9be6be82b6133fb43dad416b49be2ef5f9d4196b1680c3cb04b",
+    "weights\\base_models\\yolo26l-cls.pt": "7a3aebb7de6f5d79f0153da627a5f68bd3d7df30e648c0fdb7f9217986ee129e",
+    "aicup_data\\SolarDefectDataset_supplement\\train_groups.csv": "a0a32c7e892a72e42d986e803d8b57afc963c5ceaa959092cb375215ca48c2f8"
+  }
+}

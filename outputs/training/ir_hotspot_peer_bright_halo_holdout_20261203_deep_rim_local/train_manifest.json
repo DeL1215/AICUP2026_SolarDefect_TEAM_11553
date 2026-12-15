@@ -1,0 +1,167 @@
+{
+  "args": {
+    "run_dir": "outputs\\training\\ir_hotspot_peer_bright_halo_holdout_20261203_deep_rim_local",
+    "final_from": "None",
+    "keep_holdout_schedule": "False",
+    "select_real_color": "False",
+    "external": "None",
+    "replace_external_with_synth": "False",
+    "replace_external_with_bright_halos": "True",
+    "neighbour_channel": "False",
+    "module_heat": "0.0",
+    "external_weight": "1.0",
+    "synth_p": "None",
+    "real_pos_share": "None",
+    "color_only": "False",
+    "v3_hard": "1.0",
+    "gray_only": "False",
+    "gray_expert": "False",
+    "holdout_ids": "None",
+    "epochs": "30",
+    "patience": "6",
+    "samples": "6400",
+    "batch": "64",
+    "lr": "0.0005",
+    "workers": "4",
+    "device": "0",
+    "seed": "42",
+    "synth": "parametric",
+    "short_edge_weight": "1.0"
+  },
+  "policy": {
+    "scheme": "ir_hotspot_peer_relative_v2",
+    "size": 128,
+    "margin": 0.15,
+    "clip": [
+      -3.0,
+      10.0
+    ],
+    "c_floor": 3.0,
+    "gray": "native gray unchanged; ironbow color -> palette index (64^3 nearest table)",
+    "value": "(x - panel p50) / median_frame(p99 - p50); outside polygon 0",
+    "channels": "[value/4, value/4, polygon mask]",
+    "stats_pixels": "polygon eroded 3x3"
+  },
+  "val_groups": [
+    "G01",
+    "G03",
+    "G05",
+    "G10"
+  ],
+  "color_augmentation": {
+    "render": "per-frame auto-range onto ironbow",
+    "q_lo": [
+      0.5,
+      2.0
+    ],
+    "q_hi": [
+      99.0,
+      99.95
+    ],
+    "gamma": [
+      1.0,
+      1.8
+    ],
+    "jpeg": [
+      0,
+      75,
+      85,
+      95
+    ],
+    "val": {
+      "q_lo": 1.0,
+      "q_hi": 99.9,
+      "gamma": 1.5,
+      "jpeg": 85
+    }
+  },
+  "synthesis": {
+    "p_normal_to_positive": 0.2,
+    "real_positive_share": 0.15,
+    "cells": [
+      6,
+      10
+    ],
+    "types": {
+      "spot": 0.35,
+      "cell": 0.25,
+      "multi": 0.15,
+      "strip": 0.15,
+      "edge": 0.1
+    },
+    "amplitude_x_C": [
+      3.0,
+      9.0
+    ],
+    "edge_softness_cells": 0.15,
+    "texture": "x(0.85 + 0.3 * smoothed noise)",
+    "short_edge_hard_negative_weight": 5.0,
+    "val_rate": 0.05,
+    "val_groups": [
+      "G05",
+      "G10"
+    ],
+    "mode": "parametric",
+    "base_synthetic_draw_share": 0.12737457648376174,
+    "bright_halo": {
+      "draw_share": 0.02,
+      "double_rate": 0.1,
+      "single_strip_rate": 0.34,
+      "strip_half_length": [
+        0.075,
+        0.22
+      ],
+      "rail_fraction_of_strip": [
+        0.43,
+        0.82
+      ],
+      "deep_rim_patch_rate": 0.16,
+      "deep_rim_palette_index": [
+        4.0,
+        29.0
+      ],
+      "minimum_panel_short": 25.0,
+      "maximum_attempts": 5,
+      "pale_rate_among_replacement_normals": 0.2,
+      "jpeg": 95
+    }
+  },
+  "epochs": 30,
+  "schedule_epochs": 30,
+  "peer_center": 2.81,
+  "checkpoint_selection": "official rendered color AP with 8-view TTA",
+  "holdout_run": "",
+  "holdout_ids": null,
+  "train_panels": 23264,
+  "train_pos": 406,
+  "train_short_edge_hard": 70,
+  "val": {
+    "real_color": {
+      "panels": 3437,
+      "pos": 38
+    }
+  },
+  "sources_sha256": {
+    "training\\hotspot_peer\\train.py": "a18388ec2be9adeb9f3dcd6cf21a4258c88fdfd0fa42a0cb62f2557bd6f6b4dc",
+    "inference\\detectors\\peer_input.py": "5d4fa80059fa40ed9e1a475136f6488cfa5fe0dc00200fd0af9db79daefc25e0",
+    "weights\\base_models\\yolo26l-cls.pt": "7a3aebb7de6f5d79f0153da627a5f68bd3d7df30e648c0fdb7f9217986ee129e",
+    "aicup_data\\SolarDefectDataset_supplement\\train_groups.csv": "a0a32c7e892a72e42d986e803d8b57afc963c5ceaa959092cb375215ca48c2f8",
+    "outputs\\training\\ir_hotspot_cls_short_edge_20261126_171839_local\\short_edge_review.json": "029bcb76b096090c37d64b5fb21d5d85c43737c1e3cef27e75fdd4609533b4d6",
+    "review_tool\\ir_hotspot_corrections_v3.json": "78809d0970ddd10d2402fb143a497a1fe7923f8a23149a55e80dab1e549de0aa",
+    "training/hotspot_peer/bright_halo.py": "ceaa310bdf4f55e3e717ea1610d5ebd6bf41483cabe18585df79fc658b2f5d41"
+  },
+  "external_replacement": {
+    "external_share": 0.2063190047,
+    "eligible_halo_backgrounds": 11584,
+    "official_hotspot_donors": 406,
+    "expected_draws": {
+      "official": 0.6663064188162383,
+      "base_parametric_positive": 0.12737457648376174,
+      "bright_halo_target": 0.02,
+      "extra_official_ironbow_positive_before_halo_fallback": 0.0380586728,
+      "extra_official_ironbow_normal": 0.1482603319,
+      "all_positive": 0.27737457648376174,
+      "ironbow": 0.60315950235
+    }
+  }
+}

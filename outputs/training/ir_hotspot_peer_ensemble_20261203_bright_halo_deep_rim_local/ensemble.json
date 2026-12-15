@@ -1,0 +1,15 @@
+{
+  "combine": "mean softmax probability",
+  "members": [
+    {
+      "run": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_final_20261129_010305_local",
+      "weights": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_final_20261129_010305_local\\weights\\best.pt",
+      "weights_sha256": "573fb7bfe850f856c168e2ddc2bdbc1d1072630857c37c5977288398eafe2e43"
+    },
+    {
+      "run": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_synth_final_20261129_201337_local",
+      "weights": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_synth_final_20261129_201337_local\\weights\\best.pt",
+      "weights_sha256": "f5cf10c927a127e24c439dcdeab866ab85f6e26a106409021eea01762394313f"
+    }
+  ]
+}

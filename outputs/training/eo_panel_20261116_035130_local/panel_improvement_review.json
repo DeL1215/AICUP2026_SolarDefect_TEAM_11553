@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-19T20:25:55.239670+08:00",
+  "status": "research_only_no_model_or_pipeline_change",
+  "basis": {
+    "current_test_review": "outputs/predictions/submission_20261119_165634/debug/panel_review/review.json",
+    "legacy_val": "outputs/deprecated_data/1117old/predictions/submission_20261115_093619/panel_val_summary.json",
+    "legacy_val_limit": "11/15 old EO weights / old IR CLAHE route; not current deployed configuration or official TIoU",
+    "large_case_comparison": "outputs/deprecated_data/1119old/predictions/submission_20261117_130516/panel_large_review.json"
+  },
+  "verified_pipeline": {
+    "tile_fraction": 0.3333333333333333,
+    "overlap": 0.25,
+    "internal_edge_margin": 2,
+    "merge": "tile_only_after_trigger",
+    "trigger_weakness": "median derives from predicted objects; initial cell fragmentation can falsely appear to be a small-object scene",
+    "geometric_limit": "A full-object bbox larger than tile cannot be contained in any tile; fixed overlap also does not guarantee containment for every offset"
+  },
+  "eo_training_model_short_side_counts": {
+    "original": {
+      "lt40": 13670,
+      "40to200": 11625,
+      "200to400": 598,
+      "ge400": 0,
+      "large_tilt_ge20_instances": 30,
+      "large_tilt_ge20_source_images": 7
+    },
+    "extra": {
+      "lt40": 59,
+      "40to200": 319,
+      "200to400": 1100,
+      "ge400": 7,
+      "large_tilt_ge20_instances": 79,
+      "large_tilt_ge20_views": 13
+    }
+  },
+  "training_limit": "Counts are before online scale/rotation; original/extra may share sources, not independent scene counts",
+  "eo_current_augmentation": {
+    "degrees": 3.0,
+    "translate": 0.04,
+    "scale": 0.12,
+    "flipud": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 0.0
+  },
+  "legacy_val_eo": {
+    "first_clean": {
+      "tp": 3848,
+      "fp": 49,
+      "fn": 164
+    },
+    "tile_final": {
+      "tp": 3983,
+      "fp": 97,
+      "fn": 29
+    },
+    "fragment_like_fp": 95
+  },
+  "legacy_val_window_check": {
+    "EO": {
+      "triggered_sources": 20,
+      "ground_truth": 1470,
+      "no_complete_eligible_tile": 0
+    },
+    "IR": {
+      "triggered_sources": 9,
+      "ground_truth": 594,
+      "no_complete_eligible_tile": 0
+    }
+  },
+  "cpu_proposed_guard_replay": {
+    "rule": "Do not use current tile size when any cleaned first-pass bbox exceeds tile_side-4",
+    "blocked_sources": 0,
+    "metrics_change": 0,
+    "limit": "Only proves no change on old saved Val; no improvement proved on current Test or new weights"
+  },
+  "proposed_order": [
+    "Verify full-pass versus tile source of selected current failures after active job, keeping Panel weights fixed",
+    "Restrict small-object tiling to geometrically compatible scenes; retain tile-only behavior when triggered, no blind first-pass fusion",
+    "Target EO fine-tuning at large oblique complete panels and real crop-edge partial panels; retain full original training data and existing small-board coverage",
+    "Use training views matching actual deployed tile scale; calibrate/evaluate final complete pipeline, not only official full-image Val",
+    "Address IR separately after the routing review; no simultaneous four-model changes"
+  ],
+  "not_concluded": [
+    "Cannot attribute official 13% shortfall to these examples or infer exact FP/FN without Test GT",
+    "EO680 count10-to83 alone is not evidence that83 is incorrect",
+    "Do not add false background labels to valid panel-cell crops or reconstruct masks as rectangles merely for appearance"
+  ],
+  "references": [
+    "https://docs.ultralytics.com/guides/high-resolution-tiling/",
+    "https://arxiv.org/abs/2202.06934"
+  ],
+  "environment_limit": "Installed Ultralytics8.4.164 has no native tile argument; no package upgrade or download was performed"
+}

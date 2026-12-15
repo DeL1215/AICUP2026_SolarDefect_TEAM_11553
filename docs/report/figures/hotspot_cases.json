@@ -1,0 +1,77 @@
+{
+ "gray": {
+  "tp": 38,
+  "fp": 33,
+  "fn": 0
+ },
+ "color": {
+  "tp": 29,
+  "fp": 2,
+  "fn": 9
+ },
+ "cases": [
+  {
+   "kind": "TP",
+   "frame": "train_0348",
+   "panel": 3,
+   "group": "G01",
+   "route": "gray",
+   "prob": 0.8977,
+   "label": true
+  },
+  {
+   "kind": "TP",
+   "frame": "train_0111",
+   "panel": 6,
+   "group": "G03",
+   "route": "gray",
+   "prob": 0.9178,
+   "label": true
+  },
+  {
+   "kind": "TP",
+   "frame": "train_0121",
+   "panel": 10,
+   "group": "G03",
+   "route": "color",
+   "prob": 0.9659,
+   "label": true
+  },
+  {
+   "kind": "FP",
+   "frame": "train_0889",
+   "panel": 8,
+   "group": "G10",
+   "route": "gray",
+   "prob": 0.4431,
+   "label": false
+  },
+  {
+   "kind": "FP",
+   "frame": "train_0209",
+   "panel": 3,
+   "group": "G03",
+   "route": "gray",
+   "prob": 0.3158,
+   "label": false
+  },
+  {
+   "kind": "FN",
+   "frame": "train_0348",
+   "panel": 3,
+   "group": "G01",
+   "route": "color",
+   "prob": 0.0893,
+   "label": true
+  },
+  {
+   "kind": "FP",
+   "frame": "train_0331",
+   "panel": 11,
+   "group": "G03",
+   "route": "color",
+   "prob": 0.949,
+   "label": false
+  }
+ ]
+}

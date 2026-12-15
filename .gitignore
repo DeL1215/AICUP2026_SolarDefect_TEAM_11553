@@ -1,0 +1,27 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Official competition data is not redistributed: place it under aicup_data/ (see README)
+aicup_data/
+training/datasets/
+training/panel_datasets/
+training/**/*.cache
+
+# Weights and large outputs come from the GitHub release (scripts/download_assets.py)
+*.pt
+!inference/vlm/knowledge_bases/*/embeddings.pt
+*.part
+outputs/predictions/
+runs/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

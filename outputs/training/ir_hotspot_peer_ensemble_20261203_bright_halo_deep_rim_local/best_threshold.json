@@ -1,0 +1,202 @@
+{
+  "weight": 1.0,
+  "threshold": 0.24249351024627686,
+  "tta": true,
+  "peer_center": 2.81,
+  "mean_f1": 0.9236711372787323,
+  "metrics": {
+    "real": {
+      "at_threshold": {
+        "tp": 38,
+        "fp": 3,
+        "fn": 0,
+        "f1": 0.9620253164556962,
+        "pred_rate": 0.0119290078556881
+      },
+      "ap_bestf1": [
+        0.9818531674280025,
+        0.9620253164556962
+      ],
+      "members_ap": [
+        0.891189192113429,
+        0.9202072928402073
+      ],
+      "per_group": {
+        "G01": {
+          "tp": 7,
+          "fp": 2,
+          "fn": 0,
+          "f1": 0.875,
+          "pred_rate": 0.004339440694310511
+        },
+        "G03": {
+          "tp": 31,
+          "fp": 1,
+          "fn": 0,
+          "f1": 0.9841269841269841,
+          "pred_rate": 0.06570841889117043
+        },
+        "G05": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.0
+        },
+        "G10": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.0
+        }
+      }
+    },
+    "real_color": {
+      "at_threshold": {
+        "tp": 38,
+        "fp": 12,
+        "fn": 0,
+        "f1": 0.8636363636363636,
+        "pred_rate": 0.014547570555717195
+      },
+      "ap_bestf1": [
+        0.9680815327707929,
+        0.9620253164556962
+      ],
+      "members_ap": [
+        0.8638310842752426,
+        0.86281315231644
+      ],
+      "per_group": {
+        "G01": {
+          "tp": 7,
+          "fp": 2,
+          "fn": 0,
+          "f1": 0.875,
+          "pred_rate": 0.004339440694310511
+        },
+        "G03": {
+          "tp": 31,
+          "fp": 6,
+          "fn": 0,
+          "f1": 0.9117647058823529,
+          "pred_rate": 0.07597535934291581
+        },
+        "G05": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.0
+        },
+        "G10": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "f1": 0.0,
+          "pred_rate": 0.008
+        }
+      }
+    },
+    "synthetic": {
+      "at_threshold": {
+        "tp": 35,
+        "fp": 0,
+        "fn": 4,
+        "f1": 0.9459459459459459,
+        "pred_rate": 0.03995433789954338
+      },
+      "ap_bestf1": [
+        0.9964287848903234,
+        0.9743589743589743
+      ],
+      "members_ap": [
+        0.6948116136288471,
+        0.9939102564102564
+      ],
+      "per_group": {
+        "G05": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 3,
+          "f1": 0.9142857142857143,
+          "pred_rate": 0.0425531914893617
+        },
+        "G10": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 1,
+          "f1": 0.9743589743589743,
+          "pred_rate": 0.038
+        }
+      }
+    },
+    "synthetic_color": {
+      "at_threshold": {
+        "tp": 36,
+        "fp": 3,
+        "fn": 3,
+        "f1": 0.9230769230769231,
+        "pred_rate": 0.04452054794520548
+      },
+      "ap_bestf1": [
+        0.9650327467521803,
+        0.9382716049382716
+      ],
+      "members_ap": [
+        0.7042168895779733,
+        0.9724021855482601
+      ],
+      "per_group": {
+        "G05": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 1,
+          "f1": 0.972972972972973,
+          "pred_rate": 0.047872340425531915
+        },
+        "G10": {
+          "tp": 18,
+          "fp": 3,
+          "fn": 2,
+          "f1": 0.8780487804878049,
+          "pred_rate": 0.042
+        }
+      }
+    }
+  },
+  "policy": {
+    "scheme": "ir_hotspot_peer_relative_v2",
+    "size": 128,
+    "margin": 0.15,
+    "clip": [
+      -3.0,
+      10.0
+    ],
+    "c_floor": 3.0,
+    "gray": "native gray unchanged; ironbow color -> palette index (64^3 nearest table)",
+    "value": "(x - panel p50) / median_frame(p99 - p50); outside polygon 0",
+    "channels": "[value/4, value/4, polygon mask]",
+    "stats_pixels": "polygon eroded 3x3"
+  },
+  "weights_sha256": "1cd8729cf584d8777443908e2651e7e8f4f40eed1d7a83ceb6c93ca0656a1fa3",
+  "val_threshold": 0.48574337363243103,
+  "threshold_method": "plug-in expected-F1 maximum on the Test IR panel probabilities (no labels): argmax_t 2*sum(p>=t)/(count(p>=t)+sum(p)); Val threshold kept as val_threshold",
+  "threshold_source": {
+    "detections": "outputs/predictions/submission_20261129_204222/detections.progress.jsonl",
+    "panels": 26561,
+    "sum_probabilities": 1646.272067652084,
+    "predicted": 1543,
+    "expected_f1": 0.4849353222367711,
+    "members_run": "outputs\\training\\ir_hotspot_peer_ensemble_20261129_204156_local"
+  },
+  "color": {
+    "weights": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_bright_halo_final_20261203_deep_rim_local\\weights\\best.pt",
+    "weights_sha256": "d9f757261474d709cda81edaaf495cf653dbbe28e0dedf0b0bf7e91bc11cbe3b",
+    "threshold": 0.34969179332256317,
+    "tta": true,
+    "run": "D:\\2026CodeProjects\\AICUP_solarpanel\\outputs\\training\\ir_hotspot_peer_bright_halo_final_20261203_deep_rim_local"
+  },
+  "deployment": "20261203 actual threshold color; original gray ensemble"
+}
