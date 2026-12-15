@@ -4039,3 +4039,11 @@ python -m training.hotspot_peer.train --replace-external-with-bright-halos --add
 
 - 官標轉彩留出 3,437 片、38 正例。在同批留出探索既有候選與比例後，0.60745 原版占 85%、追加亮帶版占 15% 的分數平均，AP 0.83049→0.84104、最高 F1 0.84058→0.89855；固定 0／2／10 個誤報時命中 27→31／29→31／31→31，G01 仍未改善。比例和輔助模型使用同一留出選出，無獨立驗證。
 - 核對兩份已存 Test 分數在 200 幀、16,339 板的圖號、板號、點位和基準分數一致。保留彩色總數 1,653，85／15 新增與移除各 7 片。新增與移除完整圖在 `outputs/predictions/detection_20261203_additional_strip/blend_85_15_fixed_count_review.png`。新增的三個亮心暗環外觀接近，未證實是否為同一實體板。從查過的舊提交找到 4 筆新增框的完全相同理由。未重訓、未重推論、未送出提交或切換部署。
+
+## 2026-12-15 最終提交全量重現
+
+- **指令**：`python run_pipeline.py --stage all --modality both --debug-every 0 --output-dir outputs/predictions/reproduce_20261215`，環境依 `requirements.txt`（commit 4d7f2fb 之後），權重與 Release `v1.0-final` 相同。
+- **偵測（已驗證）**：1,392 張的 `detections.progress.jsonl` 與 `submission_20261203_bright_halo_deep_rim` 逐張相同（solar_panel 61,819、crack 50、hotspot 1,885）；`submission.json` 的 label 與 points 全部相同，0 處差異。官方格式檢查通過，coverage 完整。
+- **原因文字**：1,935 則中 1,511 則與最終提交逐字相同，424 則不同（hotspot 422、crack 2）。逐字取自官方 Train 原因句的比例：重現 1,857／1,935，最終提交 1,856／1,935。Text 分數未經平台評分，只能推測相近。
+- **時間與資源**（RTX 4060 Ti 16 GB，`reproduce_20261215_logs/gpu_usage.csv` 每 2 秒取樣）：開始 15:42:31；偵測結束 16:53:06（4,234 秒，含模型載入，平均 3.04 秒／張）；原因生成結束 17:44:28（3,083 秒，1,935 次 VLM 呼叫，約 1.6 秒／則，含 DINOv2 載入）；寫檔與格式檢查完成 17:46:13，全程約 2 小時 4 分。整卡記憶體最高 14,612 MiB，啟動前常駐 1,632 MiB。
+- **產物**：`outputs/predictions/reproduce_20261215/`、`outputs/predictions/reproduce_20261215_logs/`（皆不入 Git）。
